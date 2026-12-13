@@ -35,7 +35,7 @@ The main chips are:
 - several ICs for the bus interface
 - 1x DS1813 RESET controller
 
-- 70 MHZ crystal oscillator
+- 54 MHz crystal oscillator
 - 16 MHZ crystal oscillator (bus clock - may be optional)
 
 - Voltage regulators

@@ -27,12 +27,12 @@ The board is built with a number of features:
 - Improved system design:
   - 512k video RAM, plus 512k fast RAM, accessible using banks on the W65816 CPU
   - boot from an SPI Flash ROM
-  - up to 17.5 MHz mode (via configuration register)
+  - up to 13.5 MHz mode (via configuration register)
   - Write protection for the PET ROMs once copied to RAM
   - lower 32k RAM mappable from all of the 512k fast RAM
 - Improved Video output:
-  - VGA color video output (RGBI in 768x576 mode)
-  - based on 720x576@60Hz VGA video timing (i.e. including borders at 40/80 columns)
+  - VGA color video output (720x576 mode)
+  - based on 720x576@50Hz or 720x480@60Hz VGA video timing (i.e. including borders at 40/80 columns)
   - modifyable character set
   - 40/80 column display switchable
   - 25/50 rows display switch
