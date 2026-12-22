@@ -1,4 +1,10 @@
 
+/*
+ * This file sets up a (load) square wave data (on bottom half of 80col screen), 
+ * and sends it out via DMA
+ * It then waits for the DMA end interrupt, prints out register data on top of screen
+ * and restarts the DMA
+ */
 
 	.word $0401
 	*=$0401
@@ -68,12 +74,13 @@ start	.(
 
 	; init DMA rate; 
 	;
-	; base freq is 12MHz/16 = 750kHz
-	; multiplied by rate value is rate data
-	; is sent out to DAC.
-	; rate 17 = 44100 Hz
-	; rate 37 = 20270 Hz
-	; ..
+	; sample period is (16*RATE+1) x 4 cycles of the 54 MHz main clock,
+	; i.e. sample rate is about 54MHz / 64 / RATE = 843750 Hz / RATE
+	; (see fpga/DAC.md)
+	; rate 19  = 44408 Hz
+	; rate 38  = 22204 Hz
+	; rate 105 =  8036 Hz
+	; rate 1000 =  844 Hz
 	lda #<RATE
 	sta DAC_BASE + DAC_RATE
 	lda #>RATE
@@ -81,8 +88,8 @@ start	.(
 
 	; set up ram data
 	ldx #0
-l1	txa
-	sta CDATA,x
+	txa
+l1	sta CDATA,x
 	eor #$ff
 	inx
 	sta CDATA,x

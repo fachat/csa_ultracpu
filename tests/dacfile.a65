@@ -26,7 +26,7 @@ DAC_ST_LAST	=%00100000	; if set, last fetch has happened, and is waiting for SPI
 DAC_ST_FILL	=%00001111	; mask of number of bytes in fetch buffer
 
 DATA		=$0000	; file data in bank 9 
-RATE		=136	; approx 8kHz
+RATE		=105	; approx 8kHz
 
 CDATA		=$8400; screen mem in CPU space
 
@@ -78,12 +78,13 @@ end
 
 	; init DMA rate; 
 	;
-	; base freq is 17.5MHz/16 = 1093kHz
-	; multiplied by rate value is rate data
-	; is sent out to DAC.
-	; rate 25 = 43750 Hz
-	; rate 55 = 19886 Hz
-	; ..
+	; sample period is (16*RATE+1) x 4 cycles of the 54 MHz main clock,
+	; i.e. sample rate is about 54MHz / 64 / RATE = 843750 Hz / RATE
+	; (see fpga/DAC.md)
+	; rate 19  = 44408 Hz
+	; rate 38  = 22204 Hz
+	; rate 105 =  8036 Hz
+	; rate 1000 =  844 Hz
 	lda #<RATE
 	sta DAC_BASE + DAC_RATE
 	lda #>RATE
