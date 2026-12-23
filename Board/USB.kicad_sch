@@ -12296,7 +12296,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "32kHz"
+		(property "Value" "32.768kHz"
 			(at 257.175 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
