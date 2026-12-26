@@ -6519,7 +6519,7 @@
 	)
 	(text "internal SCL (*)"
 		(exclude_from_sim no)
-		(at 347.472 165.354 0)
+		(at 347.472 178.054 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6618,7 +6618,7 @@
 	)
 	(text "internal SDA (*)"
 		(exclude_from_sim no)
-		(at 347.472 162.814 0)
+		(at 347.472 175.514 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7249,6 +7249,16 @@
 			(type default)
 		)
 		(uuid "4468b25a-7d2f-4399-b252-09d8b98b39f1")
+	)
+	(wire
+		(pts
+			(xy 346.075 165.1) (xy 354.965 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447c2047-b380-472a-af32-d3e09c91f3da")
 	)
 	(wire
 		(pts
@@ -8542,6 +8552,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.075 162.56) (xy 354.965 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda80647-7efc-4491-a2cf-ea88d0164463")
+	)
+	(wire
+		(pts
 			(xy 259.715 58.42) (xy 259.715 66.04)
 		)
 		(stroke
@@ -9401,6 +9421,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "USB_D+"
+		(shape bidirectional)
+		(at 354.965 162.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "41662daf-f4f9-474d-9930-ede10e23d9c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 366.4468 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -10401,6 +10445,30 @@
 		(uuid "940383a6-3044-477c-a7b9-ccc18040f961")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 359.9613 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_D-"
+		(shape bidirectional)
+		(at 354.965 165.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "95194925-c7e5-467f-bd87-cee3ab160689")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 366.4468 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

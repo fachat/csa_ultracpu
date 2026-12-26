@@ -5193,9 +5193,9 @@
 		)
 		(uuid "0d7c2a9f-e870-43cc-a80f-c97e23b17f6c")
 	)
-	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option"
+	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.1A:\n- replaced ESD protection diode for USB with different type"
 		(exclude_from_sim no)
-		(at 212.09 278.765 0)
+		(at 188.214 278.13 0)
 		(effects
 			(font
 				(size 2.54 2.159)
@@ -5204,7 +5204,7 @@
 		)
 		(uuid "3d5246e5-7f97-4ce3-a6b2-161bfdde60e8")
 	)
-	(text "CSA-ULTRACPU-V2.2A-20260602"
+	(text "CSA-ULTRACPU-V3.1A-20261226"
 		(exclude_from_sim no)
 		(at 304.8 274.955 0)
 		(effects
@@ -9728,7 +9728,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "PESD5V0L1BA"
+		(property "Value" "PESD5V0V1BA"
 			(at 162.306 200.787 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9772,7 +9772,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2687118"
+		(property "LCSC" "C55497948"
 			(at 167.64 200.787 0)
 			(hide yes)
 			(show_name no)
@@ -10747,7 +10747,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "PESD5V0L1BA"
+		(property "Value" "PESD5V0V1BA"
 			(at 169.926 200.787 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10791,7 +10791,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2687118"
+		(property "LCSC" "C55497948"
 			(at 175.26 200.787 0)
 			(hide yes)
 			(show_name no)
@@ -11831,7 +11831,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
