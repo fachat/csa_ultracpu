@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "7249e18a-fc65-4fed-aa12-1655e1e3d8fa")
-	(paper "User" 508 508)
+	(paper "User" 431.8 482.6)
 	(lib_symbols
 		(symbol "74LVC2T45_3"
 			(exclude_from_sim no)
@@ -1112,6 +1112,171 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Polyfuse_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse_Small"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 0.762) (xy 1.016 -0.762) (xy 1.016 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 1.27)
+					(end 0.508 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7340,12 +7505,6 @@
 		(uuid "1425cfb9-d6b6-4784-b7b8-a11853eed0df")
 	)
 	(junction
-		(at 35.56 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19aa0b22-c9a5-467a-a593-56b66043779b")
-	)
-	(junction
 		(at 222.885 363.855)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7560,6 +7719,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91b4d085-8be1-4b9f-a42c-e1b1450ad72a")
+	)
+	(junction
+		(at 36.195 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94b77ef0-a40d-466e-a7b2-f167904dd4ce")
 	)
 	(junction
 		(at 203.835 332.105)
@@ -8534,16 +8699,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 69.85) (xy 43.815 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06583dbd-aa40-4d61-815b-d22bc4275040")
-	)
-	(wire
-		(pts
 			(xy 197.485 274.955) (xy 206.375 274.955)
 		)
 		(stroke
@@ -9011,16 +9166,6 @@
 			(type solid)
 		)
 		(uuid "1e4b91dd-4457-4d93-a57c-9fab9448e646")
-	)
-	(wire
-		(pts
-			(xy 35.56 67.945) (xy 35.56 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e80421d-7ef1-460d-8348-599e60501de7")
 	)
 	(bus
 		(pts
@@ -9774,7 +9919,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.845 69.85) (xy 35.56 69.85)
+			(xy 29.845 69.85) (xy 36.195 69.85)
 		)
 		(stroke
 			(width 0)
@@ -10121,6 +10266,16 @@
 			(type solid)
 		)
 		(uuid "55264bf9-ba2e-4aa7-b29c-44f67ed49d0e")
+	)
+	(wire
+		(pts
+			(xy 36.195 52.07) (xy 36.195 56.515)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5569e6f4-888e-4019-862a-51954d7d380b")
 	)
 	(wire
 		(pts
@@ -10561,6 +10716,16 @@
 			(type solid)
 		)
 		(uuid "6b489a91-9af0-4aaf-b7b9-c428552bbc3c")
+	)
+	(wire
+		(pts
+			(xy 36.195 61.595) (xy 36.195 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b56980a-d3ae-4eed-b2db-98b89ed42c56")
 	)
 	(wire
 		(pts
@@ -11291,6 +11456,16 @@
 			(type solid)
 		)
 		(uuid "890e4943-800e-48d6-a6ad-f764f75e7cdb")
+	)
+	(wire
+		(pts
+			(xy 36.195 69.85) (xy 43.815 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c74ac6-bb1d-4896-88de-4fdd67943274")
 	)
 	(wire
 		(pts
@@ -18201,6 +18376,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 36.195 59.055 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "052f1926-7143-46f8-bea6-59d13bd4950c")
+		(property "Reference" "F1"
+			(at 38.735 57.7849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 32.258 65.278 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
+			(at 37.465 64.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.195 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+			(at 36.195 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C269102"
+			(at 36.195 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f847a7d-5aed-4a9d-9aab-5be1b46dc983")
+		)
+		(pin "2"
+			(uuid "abfb8217-d611-42fc-af66-389e5f31c122")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/7a53c3a5-c5ea-4475-b6b5-344b9975c5d6"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:74LVC2T45")
 		(at 325.755 102.235 0)
 		(unit 2)
@@ -20347,7 +20615,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C55497948"
+		(property "LCSC" "C552583"
 			(at 67.31 90.297 0)
 			(hide yes)
 			(show_name no)
@@ -24156,7 +24424,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C55497948"
+		(property "LCSC" "C552583"
 			(at 53.34 90.297 0)
 			(hide yes)
 			(show_name no)
@@ -25697,7 +25965,7 @@
 	)
 	(symbol
 		(lib_id "csa_ultracpu-eagle-import:VCC")
-		(at 35.56 65.405 0)
+		(at 36.195 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25707,7 +25975,7 @@
 		(dnp no)
 		(uuid "e4465e64-c5a0-4506-9b13-4bd2b0d14696")
 		(property "Reference" "#SUPPLY016"
-			(at 35.56 65.405 0)
+			(at 36.195 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25718,7 +25986,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 33.655 62.23 0)
+			(at 34.29 46.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25729,7 +25997,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 65.405 0)
+			(at 36.195 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25740,7 +26008,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 65.405 0)
+			(at 36.195 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25751,7 +26019,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 65.405 0)
+			(at 36.195 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

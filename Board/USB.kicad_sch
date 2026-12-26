@@ -988,6 +988,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Polyfuse_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse_Small"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 0.762) (xy 1.016 -0.762) (xy 1.016 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.508 1.27)
+					(end 0.508 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:BAT54J"
 			(pin_numbers
 				(hide yes)
@@ -1451,6 +1616,185 @@
 					(at 0 -5.08 90)
 					(length 2.54)
 					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "csa_ultracpu-eagle-import:CPOL-EUE2.5-6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C6"
+				(at 1.143 0.4826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "47u"
+				(at 1.143 -4.5974 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CPOL-EUE2.5-6_1_0"
+				(rectangle
+					(start -1.651 -2.54)
+					(end 1.651 -1.651)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0) (xy -1.524 -0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.889) (xy 1.524 -0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -0.889) (xy 1.524 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at -0.5842 0.4064 900)
+					(effects
+						(font
+							(size 1.27 1.0795)
+						)
+						(justify left bottom)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "-"
 						(effects
 							(font
 								(size 0 0)
@@ -5193,9 +5537,9 @@
 		)
 		(uuid "0d7c2a9f-e870-43cc-a80f-c97e23b17f6c")
 	)
-	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.1A:\n- replaced ESD protection diode for USB with different type"
+	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.1A:\n- replaced ESD protection diode for USB with different type\n- Add polyfuse for USB power"
 		(exclude_from_sim no)
-		(at 188.214 278.13 0)
+		(at 190.5 271.272 0)
 		(effects
 			(font
 				(size 2.54 2.159)
@@ -5354,6 +5698,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71449cba-0d47-4d49-a014-2fae0708e87a")
+	)
+	(junction
+		(at 177.165 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72a0361e-a1da-4e3a-a405-c3b518e8ee32")
 	)
 	(junction
 		(at 66.675 202.565)
@@ -5807,6 +6157,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.055 139.7) (xy 177.165 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "258532cf-4f25-4396-ab4b-a6501a783fe2")
+	)
+	(wire
+		(pts
 			(xy 211.455 100.965) (xy 183.515 100.965)
 		)
 		(stroke
@@ -5924,6 +6284,16 @@
 			(type default)
 		)
 		(uuid "3b32ede8-77ee-4953-9ab4-f7634f8dfe76")
+	)
+	(wire
+		(pts
+			(xy 191.135 139.7) (xy 195.58 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d60f68d-4150-48b5-867a-a5a901869b12")
 	)
 	(wire
 		(pts
@@ -6397,6 +6767,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.165 139.7) (xy 177.165 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8230131f-f5cb-4f47-8f01-6cc16dc61e37")
+	)
+	(wire
+		(pts
 			(xy 83.82 121.285) (xy 145.415 121.285)
 		)
 		(stroke
@@ -6537,16 +6917,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.355 161.925) (xy 178.435 161.925)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "967f26ac-0418-4849-a42a-d7cbae08aedd")
-	)
-	(wire
-		(pts
 			(xy 178.435 164.465) (xy 170.815 164.465)
 		)
 		(stroke
@@ -6627,6 +6997,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 161.925) (xy 178.435 161.925)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a200ac7d-67da-4f12-81d8-71dc63775f59")
+	)
+	(wire
+		(pts
 			(xy 262.255 113.665) (xy 262.255 118.745)
 		)
 		(stroke
@@ -6674,6 +7054,16 @@
 			(type solid)
 		)
 		(uuid "a71c3f4c-ed3c-4d0a-9e43-b99eed34176f")
+	)
+	(wire
+		(pts
+			(xy 172.72 161.925) (xy 172.72 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a7eda402-540c-4d8e-aa1e-e37aa849b197")
 	)
 	(wire
 		(pts
@@ -7294,6 +7684,16 @@
 			(type solid)
 		)
 		(uuid "ebdfe078-bbb8-4fdc-9cc4-826048666143")
+	)
+	(wire
+		(pts
+			(xy 172.72 139.7) (xy 177.165 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ebf048c2-00e7-44e4-9d09-b144079ae0af")
 	)
 	(wire
 		(pts
@@ -9166,6 +9566,84 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:GND")
+		(at 177.165 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26b97ed9-fbe7-43eb-a5eb-257837a78991")
+		(property "Reference" "#GND068"
+			(at 177.165 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 174.625 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.165 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.165 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.165 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fda86442-e974-48da-9f24-6da69297b033")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "#GND068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
 		(at 147.955 220.345 0)
 		(unit 1)
@@ -9772,7 +10250,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C55497948"
+		(property "LCSC" "C552583"
 			(at 167.64 200.787 0)
 			(hide yes)
 			(show_name no)
@@ -10570,7 +11048,7 @@
 	)
 	(symbol
 		(lib_id "csa_ultracpu-eagle-import:VCC")
-		(at 170.815 161.925 90)
+		(at 198.12 139.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10580,7 +11058,7 @@
 		(dnp no)
 		(uuid "7fa0fa0f-27b7-4bb2-b8be-ddcab8497861")
 		(property "Reference" "#SUPPLY03"
-			(at 170.815 161.925 0)
+			(at 198.12 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10591,7 +11069,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 167.64 163.83 0)
+			(at 201.295 137.795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10602,7 +11080,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.815 161.925 0)
+			(at 198.12 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10613,7 +11091,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.815 161.925 0)
+			(at 198.12 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10624,7 +11102,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 170.815 161.925 0)
+			(at 198.12 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10791,7 +11269,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C55497948"
+		(property "LCSC" "C552583"
 			(at 175.26 200.787 0)
 			(hide yes)
 			(show_name no)
@@ -11748,6 +12226,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 188.595 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b49aa50e-cfeb-41ae-ab3f-8ee262d29a51")
+		(property "Reference" "F2"
+			(at 187.3249 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 194.31 134.112 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
+			(at 193.675 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 188.595 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+			(at 188.595 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C269102"
+			(at 188.595 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6628275-7447-4fb2-8796-63575c8d966f")
+		)
+		(pin "2"
+			(uuid "7ec8c9a8-877f-4b3e-925d-a05703683c9f")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:GND")
 		(at 140.335 144.145 0)
 		(unit 1)
@@ -12096,6 +12667,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:CPOL-EUE2.5-6")
+		(at 177.165 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbf5feb6-3f8c-4448-be9d-6c5a5eef9e71")
+		(property "Reference" "C87"
+			(at 178.308 144.2974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "47u"
+			(at 178.308 149.3774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 177.165 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.165 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.165 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C16780"
+			(at 178.308 144.2974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd3eeda1-a316-49c3-a509-77d6ecf71c84")
+		)
+		(pin "2"
+			(uuid "4ab19361-5e90-49a9-b651-ad85496f421c")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "C87")
 					(unit 1)
 				)
 			)
