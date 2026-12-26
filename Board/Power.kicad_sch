@@ -3038,6 +3038,12 @@
 		(uuid "30dc4ee9-f243-47a2-95c2-14fc88cb740e")
 	)
 	(junction
+		(at 135.255 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "315a1b4d-1509-43ac-9f81-dd8ea114a1b7")
+	)
+	(junction
 		(at 45.72 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3110,6 +3116,12 @@
 		(uuid "4a74a0db-31ad-4a4b-aa60-466ff3968a4b")
 	)
 	(junction
+		(at 40.64 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c5de91a-923d-4c51-a726-c760762a6820")
+	)
+	(junction
 		(at 83.82 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3132,6 +3144,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "518551b3-0fbc-4120-8a53-4233d78e30c2")
+	)
+	(junction
+		(at 126.365 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53a37d12-58cc-4a10-9c1d-d8804145fb85")
 	)
 	(junction
 		(at 117.475 68.58)
@@ -3410,6 +3428,18 @@
 		(uuid "b90fba83-f9cb-4f43-b9de-110c074ec9bb")
 	)
 	(junction
+		(at 126.365 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b93f315e-7644-4c9b-90b9-672c61bb93c3")
+	)
+	(junction
+		(at 135.255 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9c54ad1-ee08-4a46-ad03-7c120134468e")
+	)
+	(junction
 		(at 142.24 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3480,6 +3510,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c670a363-9f75-4219-a234-4d6a8501f83d")
+	)
+	(junction
+		(at 31.75 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c76f18a9-649f-4d77-b4e7-8ca59a5a421f")
 	)
 	(junction
 		(at 91.44 73.66)
@@ -4471,6 +4507,16 @@
 	)
 	(wire
 		(pts
+			(xy 126.365 68.58) (xy 129.54 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3f0a29f7-cd01-4b42-b453-0948c0d1b22e")
+	)
+	(wire
+		(pts
 			(xy 71.12 86.36) (xy 71.12 88.9)
 		)
 		(stroke
@@ -4551,7 +4597,7 @@
 	)
 	(wire
 		(pts
-			(xy 117.475 55.88) (xy 172.72 55.88)
+			(xy 117.475 55.88) (xy 126.365 55.88)
 		)
 		(stroke
 			(width 0.1524)
@@ -4748,6 +4794,16 @@
 			(type solid)
 		)
 		(uuid "53108ed5-8c72-493a-8698-6e3574a1e613")
+	)
+	(wire
+		(pts
+			(xy 31.75 83.82) (xy 31.75 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "532c83f4-425d-49ca-b2d3-a06dd1359826")
 	)
 	(wire
 		(pts
@@ -5021,6 +5077,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 73.66) (xy 40.64 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d1233f6-1bb7-4ac0-896e-1dc0437c56cb")
+	)
+	(wire
+		(pts
 			(xy 259.08 53.34) (xy 259.08 45.72)
 		)
 		(stroke
@@ -5068,6 +5134,26 @@
 			(type default)
 		)
 		(uuid "7063bf5c-6cf7-45f8-b1a1-f3c254fdb55c")
+	)
+	(wire
+		(pts
+			(xy 135.255 66.04) (xy 135.255 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "707f4528-154b-4433-afe8-81faa3d8d3b7")
+	)
+	(wire
+		(pts
+			(xy 135.255 55.88) (xy 135.255 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70a0aecf-39e6-4f74-a915-3a914347af40")
 	)
 	(wire
 		(pts
@@ -5141,7 +5227,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 86.36) (xy 40.64 86.36)
+			(xy 26.67 86.36) (xy 31.75 86.36)
 		)
 		(stroke
 			(width 0.1524)
@@ -5248,6 +5334,16 @@
 			(type solid)
 		)
 		(uuid "7c673e84-4571-4c57-bbdd-10376bf183ab")
+	)
+	(wire
+		(pts
+			(xy 135.255 55.88) (xy 172.72 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7e2feefb-407c-4c05-95cc-8a33b529673d")
 	)
 	(wire
 		(pts
@@ -5511,6 +5607,16 @@
 	)
 	(wire
 		(pts
+			(xy 126.365 66.04) (xy 126.365 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90c006d8-ff66-4895-8335-0aa3cd0a122e")
+	)
+	(wire
+		(pts
 			(xy 40.64 86.36) (xy 50.8 86.36)
 		)
 		(stroke
@@ -5681,6 +5787,16 @@
 	)
 	(wire
 		(pts
+			(xy 126.365 58.42) (xy 126.365 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f85c45e-ccc4-4c84-ad88-d378db271129")
+	)
+	(wire
+		(pts
 			(xy 60.96 83.82) (xy 58.42 83.82)
 		)
 		(stroke
@@ -5761,7 +5877,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 68.58) (xy 129.54 68.58)
+			(xy 119.38 68.58) (xy 126.365 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -5878,6 +5994,16 @@
 			(type solid)
 		)
 		(uuid "aaa643df-7dbb-49d7-923b-8721cc574162")
+	)
+	(wire
+		(pts
+			(xy 126.365 55.88) (xy 135.255 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ab772a39-3b45-4714-b299-84fe1e02e108")
 	)
 	(wire
 		(pts
@@ -6171,6 +6297,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.255 68.58) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c4535523-93fd-4f90-86e2-fc64f8639d97")
+	)
+	(wire
+		(pts
 			(xy 129.54 83.82) (xy 129.54 68.58)
 		)
 		(stroke
@@ -6208,6 +6344,16 @@
 			(type solid)
 		)
 		(uuid "c63f81ee-2a6d-4e98-a743-0d2778dcd552")
+	)
+	(wire
+		(pts
+			(xy 126.365 55.88) (xy 127 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c67b914f-34d4-4e38-9ecd-06b577726a66")
 	)
 	(wire
 		(pts
@@ -6561,6 +6707,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 86.36) (xy 40.64 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "da7e35f6-747a-4ecf-8322-c005c8deca93")
+	)
+	(wire
+		(pts
 			(xy 108.585 68.58) (xy 109.22 68.58)
 		)
 		(stroke
@@ -6728,6 +6884,16 @@
 			(type solid)
 		)
 		(uuid "e5c4c264-ac2d-43da-bfd0-3e4a964358be")
+	)
+	(wire
+		(pts
+			(xy 31.75 76.2) (xy 31.75 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5d9748f-d677-433d-93e0-45f26941cfeb")
 	)
 	(wire
 		(pts
@@ -6971,7 +7137,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 68.58) (xy 160.02 68.58)
+			(xy 129.54 68.58) (xy 135.255 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -8766,6 +8932,98 @@
 	)
 	(symbol
 		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
+		(at 31.75 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27b736f7-e309-4329-b170-e17c804a53ac")
+		(property "Reference" "C85"
+			(at 33.274 78.359 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 33.274 83.439 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "csa_ultracpu:C0603"
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 33.274 78.359 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d604dda1-afcd-450e-8d79-918bafeb37cc")
+		)
+		(pin "2"
+			(uuid "37557774-567f-4eaf-bee9-ff5ed68da1d6")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
+					(reference "C85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
 		(at 162.56 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -9189,6 +9447,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
+		(at 135.255 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3561b721-a017-42e4-bf8e-201d06bf4128")
+		(property "Reference" "C84"
+			(at 136.779 60.579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 136.779 65.659 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "csa_ultracpu:C0603"
+			(at 135.255 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.255 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.255 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 136.779 60.579 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef6e759c-9355-48f1-af39-9e52b6b7574e")
+		)
+		(pin "2"
+			(uuid "59b47900-bfbc-46e1-9a63-93afe0e81991")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -13935,7 +14285,7 @@
 	)
 	(symbol
 		(lib_id "csa_ultracpu-eagle-import:VCC")
-		(at 30.48 86.36 90)
+		(at 24.13 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13945,7 +14295,7 @@
 		(dnp no)
 		(uuid "b57ff1ad-a690-4ca4-a507-d7668f5f2ef2")
 		(property "Reference" "#V06"
-			(at 30.48 86.36 0)
+			(at 24.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13956,7 +14306,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 27.305 88.265 0)
+			(at 20.955 88.265 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13967,7 +14317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 86.36 0)
+			(at 24.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13978,7 +14328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 86.36 0)
+			(at 24.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13989,7 +14339,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.48 86.36 0)
+			(at 24.13 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,6 +14817,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
+		(at 126.365 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1d6bc26-7e25-45d4-abbf-d8cd4cc7d141")
+		(property "Reference" "C83"
+			(at 127.889 60.579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 127.889 65.659 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "csa_ultracpu:C0603"
+			(at 126.365 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 126.365 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 126.365 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 127.889 60.579 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "650c2b9c-7e1a-4aff-b95c-d6c28da8bed1")
+		)
+		(pin "2"
+			(uuid "9dc1e30f-9a3a-49f2-b1e8-a6c2e6a4ba0b")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
+					(reference "C83")
 					(unit 1)
 				)
 			)

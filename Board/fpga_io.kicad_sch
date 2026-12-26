@@ -10268,7 +10268,7 @@
 			)
 		)
 	)
-	(global_label "{slash}BE_IN"
+	(global_label "{slash}BE_SEL"
 		(shape bidirectional)
 		(at 64.77 219.71 180)
 		(fields_autoplaced yes)
@@ -10280,7 +10280,7 @@
 		)
 		(uuid "830e8802-89ea-4bb0-9649-e31c89cbbdb4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.2363 219.71 0)
+			(at 52.814 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
