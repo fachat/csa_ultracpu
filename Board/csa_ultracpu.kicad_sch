@@ -381,7 +381,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Changes in 3.0A:\n- Move from TQFP XC6XLS9 to a BGA XC6XLS25 Spartan variant \n  for more I/O and logic capacity.\n- Extend SRAM from 512k x 8 chips to 512k x 16 for double \n  RAM capacity\n- move SPI selector into the FPGA\n"
+	(text "Changes in 3.0A:\n- Move from TQFP XC6XLS9 to a BGA XC6XLS25 Spartan variant \n  for more I/O and logic capacity.\n- Extend SRAM from 512k x 8 chips to 512k x 16 for double \n  RAM capacity\n- move SPI selector into the FPGA\nChanges in 3.1A:\n- redesign bus interface to allow bi-directional transfers\n  (i.e. bus master reads/writes on system memory)\n- Fix I2C design for monitor EDID read out"
 		(exclude_from_sim no)
 		(at 49.53 144.78 0)
 		(effects

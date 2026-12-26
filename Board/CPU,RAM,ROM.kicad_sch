@@ -4481,7 +4481,7 @@
 		)
 		(uuid "4752df34-8142-4d58-8f07-af4efabae6f0")
 	)
-	(text "CSA-UTRACPU-V3.0A"
+	(text "CSA-UTRACPU-V3.1A"
 		(exclude_from_sim no)
 		(at 318.77 261.62 0)
 		(effects
@@ -9399,6 +9399,17 @@
 		)
 		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 331.47 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C90755"
+			(at 331.47 120.015 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -988,6 +988,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:BAT54J"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BAT54J"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-323F"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "30V 200mA Schottky diode, SOD-323F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SOD?323F*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAT54J_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAT54J_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "csa_ultracpu-eagle-import:C-EUC0603"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1742,177 +1908,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "csa_ultracpu-eagle-import:DIODE-D-5"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 2.54 0.4826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 2.54 -2.3114 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "csa_ultracpu:D-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "DIODE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DIODE-D-5_1_0"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "C"
 						(effects
 							(font
 								(size 0 0)
@@ -5187,7 +5182,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CSA-ULTRACPU-V3.0A"
+	(text "CSA-ULTRACPU-V3.1A"
 		(exclude_from_sim no)
 		(at 304.8 252.095 0)
 		(effects
@@ -5662,6 +5657,16 @@
 	)
 	(wire
 		(pts
+			(xy 211.455 179.705) (xy 218.44 179.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1859c2da-d944-47e8-955e-fa00b39ef402")
+	)
+	(wire
+		(pts
 			(xy 144.78 74.295) (xy 199.39 74.295)
 		)
 		(stroke
@@ -5860,16 +5865,6 @@
 		)
 		(uuid "2f780eaa-44d6-42ad-8e30-1c4fb18a7ebe")
 	)
-	(wire
-		(pts
-			(xy 221.615 179.705) (xy 211.455 179.705)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2fb6e3ed-1657-4241-bfd3-49ca2fc8a33d")
-	)
 	(polyline
 		(pts
 			(xy 403.86 282.575) (xy 403.86 17.78)
@@ -6012,16 +6007,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.895 179.705) (xy 43.815 179.705)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4837d1b7-8e5e-495f-95a0-7ceb5683791e")
-	)
-	(wire
-		(pts
 			(xy 155.575 179.705) (xy 155.575 184.785)
 		)
 		(stroke
@@ -6049,6 +6034,16 @@
 			(type default)
 		)
 		(uuid "4f561d28-c16b-44af-a0d2-60847d6a0690")
+	)
+	(wire
+		(pts
+			(xy 74.295 177.8) (xy 60.325 177.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "517a80f8-5226-41ed-b57d-c44752c6611c")
 	)
 	(wire
 		(pts
@@ -6149,6 +6144,16 @@
 			(type default)
 		)
 		(uuid "6980e450-29e0-435b-9d04-9c4be813b7a5")
+	)
+	(wire
+		(pts
+			(xy 210.185 161.925) (xy 219.075 161.925)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba549e1-e803-4fe1-ae5b-fdc9f7edc1dc")
 	)
 	(wire
 		(pts
@@ -6322,6 +6327,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.295 174.625) (xy 92.075 174.625)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7a25b4d5-4de5-493f-8acf-85b44a64ca00")
+	)
+	(wire
+		(pts
 			(xy 165.735 200.025) (xy 165.735 177.165)
 		)
 		(stroke
@@ -6349,16 +6364,6 @@
 			(type solid)
 		)
 		(uuid "7c0238c1-624a-4ded-8981-f123cc944e63")
-	)
-	(wire
-		(pts
-			(xy 92.075 174.625) (xy 53.975 174.625)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "7d22f7c3-39ca-4866-b5c4-bfd31129436c")
 	)
 	(wire
 		(pts
@@ -6552,16 +6557,6 @@
 	)
 	(wire
 		(pts
-			(xy 221.615 161.925) (xy 211.455 161.925)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "9713513f-d946-4e8c-bdbd-008438854015")
-	)
-	(wire
-		(pts
 			(xy 168.275 210.185) (xy 165.735 210.185)
 		)
 		(stroke
@@ -6649,6 +6644,16 @@
 			(type default)
 		)
 		(uuid "a5449c47-3d79-4e76-8ce7-a61e90487fde")
+	)
+	(wire
+		(pts
+			(xy 226.06 179.705) (xy 226.695 179.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5b7ef2a-1c18-4d9d-9981-f7ce558fea96")
 	)
 	(wire
 		(pts
@@ -6879,6 +6884,16 @@
 			(type solid)
 		)
 		(uuid "c03e65f5-2188-46b3-879c-9765a1fe588e")
+	)
+	(wire
+		(pts
+			(xy 74.295 177.8) (xy 74.295 174.625)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c04101ed-78ef-4d75-8249-ac79819bdcde")
 	)
 	(wire
 		(pts
@@ -7352,13 +7367,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.895 179.705) (xy 48.895 174.625)
+			(xy 46.99 177.8) (xy 52.705 177.8)
 		)
 		(stroke
-			(width 0.1524)
-			(type solid)
+			(width 0)
+			(type default)
 		)
-		(uuid "f542cdc9-9560-4a71-b4d8-91da48bd4934")
+		(uuid "f67b61e6-d2f9-467d-b44d-b0b04db71d53")
 	)
 	(wire
 		(pts
@@ -7431,7 +7446,7 @@
 		(uuid "fc02f576-0870-4c4b-b0e4-fa85879edbfb")
 	)
 	(label "/USBINT"
-		(at 61.595 174.625 0)
+		(at 74.295 174.625 0)
 		(effects
 			(font
 				(size 1.2446 1.2446)
@@ -7740,17 +7755,17 @@
 	)
 	(global_label "/IRQ"
 		(shape bidirectional)
-		(at 43.815 179.705 0)
+		(at 46.99 177.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7f2ec02f-5542-4f2f-8b96-d58c6c1698a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.8573 179.705 0)
+			(at 40.9477 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7758,23 +7773,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "/RES"
 		(shape bidirectional)
-		(at 211.455 161.925 0)
+		(at 210.185 161.925 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "83641117-cce8-43ae-8053-7767203b4240")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 217.7937 161.925 0)
+			(at 203.8463 161.925 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7782,7 +7797,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -7932,17 +7947,17 @@
 	)
 	(global_label "/IRQ"
 		(shape bidirectional)
-		(at 213.995 179.705 0)
+		(at 211.455 179.705 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "beaf7347-5be5-44a6-a1bb-fcdd2b8291fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 220.0373 179.705 0)
+			(at 205.4127 179.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7950,7 +7965,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -8976,6 +8991,97 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "JP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 222.885 161.925 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20de2ba7-1888-4917-a1b7-6738b057258e")
+		(property "Reference" "D2"
+			(at 222.5675 155.575 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 222.5675 158.115 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 222.885 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 222.885 161.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 222.885 161.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7422626"
+			(at 222.885 161.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c78cd7c5-9ff3-4639-9445-b0f76b30cb57")
+		)
+		(pin "1"
+			(uuid "a88ada61-9d91-42a9-8e49-b86286cd88ed")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -11382,98 +11488,6 @@
 		)
 	)
 	(symbol
-		(lib_id "csa_ultracpu-eagle-import:DIODE-D-5")
-		(at 224.155 161.925 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aac3b9d3-2c3a-4282-b1a1-39bb90038e65")
-		(property "Reference" "D8"
-			(at 221.615 162.4076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 221.615 159.6136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:D-5"
-			(at 224.155 161.925 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.155 161.925 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.155 161.925 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C402212"
-			(at 221.615 162.4076 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A"
-			(uuid "d7ef7f6c-c22a-4731-95cd-c05a5642fb7a")
-		)
-		(pin "C"
-			(uuid "8a1a303d-d909-4bf1-9ce5-0339025f41d3")
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
 		(at 66.675 196.215 90)
 		(unit 1)
@@ -11560,6 +11574,96 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 56.515 177.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0716507-4478-45f4-a45e-02adb4c5406d")
+		(property "Reference" "D3"
+			(at 56.388 180.594 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 56.8325 174.625 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 56.515 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 56.515 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 56.515 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7422626"
+			(at 56.515 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "329541ac-718a-4d2a-a8d9-a1938649aa1e")
+		)
+		(pin "1"
+			(uuid "560d957a-ca4f-40bd-be07-04ef6547a96e")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11998,98 +12102,6 @@
 		)
 	)
 	(symbol
-		(lib_id "csa_ultracpu-eagle-import:DIODE-D-5")
-		(at 51.435 174.625 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6b1d24e-587e-4e35-8f4f-f99e6ae8b914")
-		(property "Reference" "D5"
-			(at 53.975 174.1424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 53.975 176.9364 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:D-5"
-			(at 51.435 174.625 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 51.435 174.625 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 51.435 174.625 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C402212"
-			(at 53.975 174.1424 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A"
-			(uuid "df8f8393-0ae6-4764-a883-8cae48a09f90")
-		)
-		(pin "C"
-			(uuid "7147b5ff-db45-4906-a3d0-fa1d79a08764")
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
 		(at 74.295 196.215 90)
 		(unit 1)
@@ -12340,7 +12352,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3013591"
+		(property "LCSC" "C2236"
 			(at 253.619 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -12924,98 +12936,6 @@
 		)
 	)
 	(symbol
-		(lib_id "csa_ultracpu-eagle-import:DIODE-D-5")
-		(at 224.155 179.705 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f08ca07c-687d-4554-a517-74ff10d84a20")
-		(property "Reference" "D6"
-			(at 226.695 179.2224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 226.695 182.0164 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:D-5"
-			(at 224.155 179.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.155 179.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.155 179.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C402212"
-			(at 226.695 179.2224 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A"
-			(uuid "7978c3cb-0c9a-43e0-844d-41ad5cb5c238")
-		)
-		(pin "C"
-			(uuid "60dcdd13-0965-4399-adf7-b144feb66967")
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "74xx:74LVC125")
 		(at 223.52 53.34 0)
 		(unit 5)
@@ -13140,6 +13060,97 @@
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "U2")
 					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 222.25 179.705 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc1b4ad0-6dca-4afe-8045-dd2650375d86")
+		(property "Reference" "D1"
+			(at 222.5675 173.355 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 222.5675 175.895 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 222.25 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 222.25 179.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 222.25 179.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7422626"
+			(at 222.25 179.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b921d8d1-fbb6-40b6-a96c-ad7c7538f416")
+		)
+		(pin "1"
+			(uuid "2c26911f-9ec2-4ad9-b56a-6b89b6a783d1")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "D1")
+					(unit 1)
 				)
 			)
 		)
