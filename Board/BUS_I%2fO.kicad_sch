@@ -19477,7 +19477,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 74.93 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -19510,7 +19510,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
+		(property "LCSC" "C4190"
 			(at 73.4314 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -21555,7 +21555,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "4k7"
 			(at 52.832 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21566,7 +21566,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 49.53 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -21599,7 +21599,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
+		(property "LCSC" "C23162"
 			(at 48.0314 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -21865,7 +21865,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 64.77 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -21898,7 +21898,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
+		(property "LCSC" "C4190"
 			(at 63.2714 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -22553,7 +22553,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 69.85 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -22586,7 +22586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
+		(property "LCSC" "C4190"
 			(at 68.3514 147.955 0)
 			(hide yes)
 			(show_name no)
@@ -22634,7 +22634,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "4k7"
 			(at 45.212 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22645,7 +22645,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 41.91 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -22678,7 +22678,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17520"
+		(property "LCSC" "C23162"
 			(at 40.4114 193.04 0)
 			(hide yes)
 			(show_name no)

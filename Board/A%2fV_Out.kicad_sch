@@ -5256,7 +5256,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k5"
+		(property "Value" "2k2"
 			(at 145.415 42.5449 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5300,7 +5300,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22843"
+		(property "LCSC" "C4190"
 			(at 137.16 41.275 0)
 			(hide yes)
 			(show_name no)
@@ -6571,7 +6571,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k5"
+		(property "Value" "2k2"
 			(at 152.4 42.5449 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6615,7 +6615,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22843"
+		(property "LCSC" "C4190"
 			(at 144.145 41.275 0)
 			(hide yes)
 			(show_name no)
