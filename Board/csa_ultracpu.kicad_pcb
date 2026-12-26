@@ -9578,7 +9578,7 @@
 				)
 			)
 		)
-		(path "/7a53c3a5-c5ea-4475-b6b5-344b9975c5d6/b0cb43b1-245c-4a0a-80f8-173c66f6c370")
+		(path "/7a53c3a5-c5ea-4475-b6b5-344b9975c5d6/e0461a32-b2e9-4251-b184-27321a4fe54c")
 		(sheetname "/BUS I/O/")
 		(sheetfile "BUS_I%2fO.kicad_sch")
 		(units
@@ -17712,7 +17712,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C269102"
+		(property "LCSC" "C269104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44588,7 +44588,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C269102"
+		(property "LCSC" "C269104"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
