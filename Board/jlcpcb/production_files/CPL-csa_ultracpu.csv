@@ -144,9 +144,9 @@ R18,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,182.4,-119.4,0.0,top
 R19,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,82.9564,-94.488,90.0,top
 R2,33,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,214.5461,-88.331675,0.0,top
 R20,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,101.5492,-91.4908,90.0,top
-R21,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,140.7668,-107.1372,0.0,top
+R21,1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,140.7668,-107.1372,0.0,top
 R22,390,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,220.205,-141.7292,180.0,top
-R23,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,163.322,-80.6704,-90.0,top
+R23,1k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,163.322,-80.6704,-90.0,top
 R24,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,167.000475,-57.80405,180.0,top
 R25,1k5,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,177.3075,-115.56,180.0,top
 R26,10k,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,220.2688,-104.394,0.0,top

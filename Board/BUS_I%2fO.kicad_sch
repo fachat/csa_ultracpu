@@ -19695,11 +19695,13 @@
 		)
 		(property "LCSC" "C202288"
 			(at 48.26 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "10"
@@ -23477,7 +23479,7 @@
 	)
 	(symbol
 		(lib_id "74xx:SN74LV4T125")
-		(at 297.18 42.545 180)
+		(at 297.18 42.545 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23485,28 +23487,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e5169ea3-03ec-4f72-b204-f93f2a70c483")
 		(property "Reference" "U7"
-			(at 303.53 41.2749 0)
+			(at 286.512 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "SN74LV4T125"
-			(at 303.53 43.8149 0)
+			(at 277.622 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
@@ -23543,7 +23544,7 @@
 			)
 		)
 		(property "LCSC" "C90755"
-			(at 303.53 41.2749 0)
+			(at 290.83 43.8151 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
