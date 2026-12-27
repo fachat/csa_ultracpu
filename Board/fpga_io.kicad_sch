@@ -6627,9 +6627,9 @@
 		)
 		(uuid "dfa395a0-520d-419c-bccd-a162623679fc")
 	)
-	(text "Changes\nV3.1A:\n- remove the DONE-driven '125 type pull-downs with simple pull down resistors\n- add more lines for new bi-directional bus interface\n- add I/O for bus I2C lines"
+	(text "Changes\nV3.1A:\n- remove the DONE-driven '125 type pull-downs with simple pull down resistors\n- add more lines for new bi-directional bus interface\n- add I/O for bus I2C and experimental USB lines\n- add separate CPU_RDY\n"
 		(exclude_from_sim no)
-		(at 20.828 283.718 0)
+		(at 21.336 279.654 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -7629,6 +7629,16 @@
 			(type default)
 		)
 		(uuid "76f7253a-6442-4c85-8d5d-fed8b7690923")
+	)
+	(wire
+		(pts
+			(xy 346.075 210.82) (xy 354.33 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3d6d6a-3cf9-4198-b23f-f6cc9e1f4396")
 	)
 	(wire
 		(pts
@@ -9085,6 +9095,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "CPU_RDY"
+		(shape bidirectional)
+		(at 354.33 210.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "2cd928d6-62fe-4a17-a537-126b1d51e6dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 366.6416 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)

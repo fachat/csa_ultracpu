@@ -7559,6 +7559,12 @@
 		(uuid "40359173-8a14-493e-8f87-755ed27698df")
 	)
 	(junction
+		(at 251.46 84.455)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40754756-5e6c-49d6-bd5a-12d65d0c759b")
+	)
+	(junction
 		(at 124.46 158.115)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8737,6 +8743,16 @@
 		)
 		(uuid "0914450c-8d16-400e-ba8c-a9564bcd93b2")
 	)
+	(wire
+		(pts
+			(xy 251.46 78.105) (xy 251.46 84.455)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "096c15ea-2147-46e2-953d-946cfd9e0565")
+	)
 	(bus
 		(pts
 			(xy 127 318.135) (xy 127 320.675)
@@ -8916,6 +8932,16 @@
 			(type default)
 		)
 		(uuid "13ce4c15-aa8a-4aba-a326-b449df07ec3c")
+	)
+	(wire
+		(pts
+			(xy 254.635 78.105) (xy 251.46 78.105)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14ea177d-e880-4d93-ad30-e166fa95c747")
 	)
 	(wire
 		(pts
@@ -9199,7 +9225,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 84.455) (xy 271.78 84.455)
+			(xy 243.84 84.455) (xy 251.46 84.455)
 		)
 		(stroke
 			(width 0.1524)
@@ -10326,6 +10352,16 @@
 			(type solid)
 		)
 		(uuid "5a1775c1-5d07-462b-aee3-7ba8b406c36c")
+	)
+	(wire
+		(pts
+			(xy 251.46 84.455) (xy 271.78 84.455)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5a9ebbde-1905-452e-a9b3-b676203b87a8")
 	)
 	(wire
 		(pts
@@ -13366,6 +13402,16 @@
 			(type solid)
 		)
 		(uuid "e2c04fcb-237a-4a02-83d9-dcf4321a2067")
+	)
+	(wire
+		(pts
+			(xy 264.795 78.105) (xy 267.335 78.105)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e32266ff-c16c-435a-9b30-6d6aa75dac0d")
 	)
 	(wire
 		(pts
@@ -17246,6 +17292,30 @@
 		(uuid "5d06d229-44c4-420e-9877-7275bfd655d2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 104.8268 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape bidirectional)
+		(at 267.335 78.105 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "61bd697b-24d7-4174-8c67-0db509a72531")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.7866 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27380,6 +27450,98 @@
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/7a53c3a5-c5ea-4475-b6b5-344b9975c5d6"
 					(reference "IC18")
 					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/5")
+		(at 259.715 78.105 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f918c385-39aa-4e7c-b1a6-eed6c641c785")
+		(property "Reference" "R49"
+			(at 263.525 79.6036 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "4k7"
+			(at 263.525 74.803 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 259.715 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.715 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.715 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 263.525 79.6036 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e266c69-371c-4168-9074-1a2d73d2d46a")
+		)
+		(pin "2"
+			(uuid "ade4c76d-24ba-481d-8250-0772ef26b657")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/7a53c3a5-c5ea-4475-b6b5-344b9975c5d6"
+					(reference "R49")
+					(unit 1)
 				)
 			)
 		)

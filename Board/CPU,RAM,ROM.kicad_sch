@@ -3089,6 +3089,165 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "csa_ultracpu-eagle-import:R-EU_0204/5"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -3.81 1.4986 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -3.81 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "csa_ultracpu:0204_5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RESISTOR, European symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R-EU_0204/5_1_0"
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.889) (xy 2.54 -0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.889) (xy -2.54 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.889) (xy 2.54 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "csa_ultracpu-eagle-import:R-EU_0207/2V"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4470,7 +4629,7 @@
 		)
 		(uuid "30dc35f1-a217-4eed-b547-27c3144ef3fd")
 	)
-	(text "CSA-ULTRACPU-V3.0A-20260905"
+	(text "CSA-ULTRACPU-V3.1A-20261227"
 		(exclude_from_sim no)
 		(at 318.77 284.48 0)
 		(effects
@@ -4503,7 +4662,7 @@
 		)
 		(uuid "7e05716d-e160-471e-a97c-c72611e1837a")
 	)
-	(text "V2.0A:\n- use CCLK for all SPI clocks\n- add switchable CPU BE input\n- VCCAUX is 3.3V now\n- Added test points\nV2.0B:\n- IC6 power supply to 3.3V instead of 5V\n- Pulldown /RES as long as DONE is low\nV2.1A:\n- use TSOP-II 44 pin package for SRAM\n- use 3225 package for 54MHz SMD oscillator\nV3.0A:\n- go from VGA to HDMI\n- go to larger FPGA in BGA package,\n  move FPGA to own page\n- use 16bit Fast RAM IC"
+	(text "V2.0A:\n- use CCLK for all SPI clocks\n- add switchable CPU BE input\n- VCCAUX is 3.3V now\n- Added test points\nV2.0B:\n- IC6 power supply to 3.3V instead of 5V\n- Pulldown /RES as long as DONE is low\nV2.1A:\n- use TSOP-II 44 pin package for SRAM\n- use 3225 package for 54MHz SMD oscillator\nV3.0A:\n- go from VGA to HDMI\n- go to larger FPGA in BGA package,\n  move FPGA to own page\n- use 16bit Fast RAM IC\nV3.1A:\n- separate CPU RDY from the bus RDY"
 		(exclude_from_sim no)
 		(at 326.39 241.3 0)
 		(effects
@@ -4673,6 +4832,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "919da6cd-761b-4c34-8a5f-04c80a9b9095")
+	)
+	(junction
+		(at 144.145 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93c05a2a-6313-4356-9baf-65d7212c89df")
 	)
 	(junction
 		(at 224.79 167.64)
@@ -4906,7 +5071,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 176.53) (xy 222.25 176.53)
+			(xy 214.63 176.53) (xy 234.95 176.53)
 		)
 		(stroke
 			(width 0.1524)
@@ -5013,16 +5178,6 @@
 			(type default)
 		)
 		(uuid "1baa4853-0ffe-4bfc-92a3-2bf8e3572be7")
-	)
-	(wire
-		(pts
-			(xy 222.25 176.53) (xy 232.41 176.53)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "1c2c08cc-9333-4d2f-b1cf-25fa18aa6085")
 	)
 	(wire
 		(pts
@@ -5636,16 +5791,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 171.45) (xy 151.13 171.45)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "63dedb34-1d11-4d85-bc69-b5193eb992ac")
-	)
-	(wire
-		(pts
 			(xy 95.25 168.91) (xy 105.41 168.91)
 		)
 		(stroke
@@ -5673,6 +5818,16 @@
 			(type solid)
 		)
 		(uuid "67e19763-a192-4f20-9c6c-91365f97a6f4")
+	)
+	(wire
+		(pts
+			(xy 146.685 155.575) (xy 144.145 155.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "691fa665-dec5-4ef1-92e7-c1cc2390a012")
 	)
 	(wire
 		(pts
@@ -5953,6 +6108,16 @@
 			(type solid)
 		)
 		(uuid "8afe0e98-f893-4b4b-965f-2c828186e4b6")
+	)
+	(wire
+		(pts
+			(xy 144.145 155.575) (xy 144.145 159.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c9a5367-8e9a-4d03-9419-096bf601ab14")
 	)
 	(wire
 		(pts
@@ -6276,6 +6441,16 @@
 	)
 	(wire
 		(pts
+			(xy 136.525 171.45) (xy 144.145 171.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "bc310f0e-0024-4598-844c-53e9eb53b4eb")
+	)
+	(wire
+		(pts
 			(xy 184.15 143.51) (xy 171.45 143.51)
 		)
 		(stroke
@@ -6446,6 +6621,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.145 171.45) (xy 184.15 171.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ceedc8b4-a179-4a85-903b-3cbcd5c1a70a")
+	)
+	(wire
+		(pts
 			(xy 161.29 166.37) (xy 184.15 166.37)
 		)
 		(stroke
@@ -6473,6 +6658,16 @@
 			(type solid)
 		)
 		(uuid "d1554101-083c-4d42-8b8f-40e82afadf72")
+	)
+	(wire
+		(pts
+			(xy 144.145 169.545) (xy 144.145 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b52e7e-ea30-4e84-9acd-3245ccd92284")
 	)
 	(wire
 		(pts
@@ -7858,7 +8053,7 @@
 	)
 	(global_label "V33"
 		(shape bidirectional)
-		(at 217.17 176.53 0)
+		(at 234.95 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7868,7 +8063,7 @@
 		)
 		(uuid "76953dda-6533-4fdb-acf2-e7f3b62fc144")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.4928 176.53 0)
+			(at 240.2728 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,6 +8963,30 @@
 			)
 		)
 	)
+	(global_label "V33"
+		(shape bidirectional)
+		(at 146.685 155.575 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left)
+		)
+		(uuid "e28e2c9a-e8e4-45e6-a05f-65f63183ab6b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.0078 155.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "{slash}SPI_FLASH"
 		(shape bidirectional)
 		(at 109.22 83.82 0)
@@ -8888,19 +9107,19 @@
 			)
 		)
 	)
-	(global_label "RDY"
+	(global_label "CPU_RDY"
 		(shape bidirectional)
-		(at 166.37 171.45 0)
+		(at 136.525 171.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 0.889 0.889)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e95f01a6-3269-41f4-b8d5-6b4dd892ebd2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.7774 171.45 0)
+			(at 127.731 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8908,7 +9127,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -9273,7 +9492,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k7"
 			(at 220.472 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9284,7 +9503,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 217.17 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -9317,7 +9536,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
+		(property "LCSC" "C23162"
 			(at 215.6714 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9492,7 +9711,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k7"
 			(at 230.632 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9503,7 +9722,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 227.33 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -9536,7 +9755,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
+		(property "LCSC" "C23162"
 			(at 225.8314 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -11786,6 +12005,98 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/5")
+		(at 144.145 164.465 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eedc6afa-4315-4c63-b840-38f4bc7f5e64")
+		(property "Reference" "R48"
+			(at 142.6464 168.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "4k7"
+			(at 147.447 168.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 144.145 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.145 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.145 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 142.6464 168.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd7da139-329b-4fff-b6e1-6015ee119d8a")
+		)
+		(pin "2"
+			(uuid "cc99080f-cd84-4270-83d7-a698735ee3eb")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/eedf0d8e-348e-4413-8cbb-f9fc41eecd37"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:JP4E")
 		(at 245.11 184.15 270)
 		(unit 1)
@@ -11906,7 +12217,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k7"
 			(at 184.912 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11917,7 +12228,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 181.61 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -11950,7 +12261,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
+		(property "LCSC" "C23162"
 			(at 180.1114 218.44 0)
 			(hide yes)
 			(show_name no)
