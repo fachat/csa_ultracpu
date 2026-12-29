@@ -4924,274 +4924,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "csa_ultracpu-eagle-import:SD-CARD-GRAVI"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -5.08 22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -5.08 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "csa_ultracpu:GRAVITECH-SDCARD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SD-CARD-GRAVI_1_0"
-				(polyline
-					(pts
-						(xy -7.62 22.86) (xy 10.16 22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -22.86) (xy -7.62 22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 22.86) (xy 10.16 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -22.86) (xy -7.62 -22.86)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at -12.7 -12.7 0)
-					(length 5.08)
-					(name "V33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 5.08)
-					(name "CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "CD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 15.24 0)
-					(length 5.08)
-					(name "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 5.08)
-					(name "DI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "DI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 10.16 0)
-					(length 5.08)
-					(name "DO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "DO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -12.7 -17.78 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -12.7 -10.16 0)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "csa_ultracpu-eagle-import:USB-A-H"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5537,9 +5269,9 @@
 		)
 		(uuid "0d7c2a9f-e870-43cc-a80f-c97e23b17f6c")
 	)
-	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.1A:\n- replaced ESD protection diode for USB with different type\n- Add polyfuse for USB power"
+	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.0A:\n- add extra own SD card slot (don't populate U2 if \n  SD card adapter in SD-CARD_GRAVI is used\nV3.1A:\n- replaced ESD protection diode for USB with different type\n- Add polyfuse for USB power\n- remove old SD card adapter (wasn't working anyway with U2)\n- put enables on U2 to gnd"
 		(exclude_from_sim no)
-		(at 190.5 271.272 0)
+		(at 187.198 275.844 0)
 		(effects
 			(font
 				(size 2.54 2.159)
@@ -5670,12 +5402,6 @@
 		(uuid "39f497b8-98df-45a4-8cba-43b7c8d05990")
 	)
 	(junction
-		(at 94.615 106.045)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4152d879-95a8-4117-a89b-65f480170ba3")
-	)
-	(junction
 		(at 150.495 194.945)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5760,28 +5486,10 @@
 		(uuid "ac769157-4e8f-4eba-8fb2-08db25d48c8b")
 	)
 	(junction
-		(at 83.82 121.285)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb47b75a-2593-4414-82e6-20e344ba7b87")
-	)
-	(junction
-		(at 80.01 116.205)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb98ec2d-a7bf-47a0-8775-3f61bd0fede8")
-	)
-	(junction
 		(at 94.615 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c15e1d9b-0b18-40c8-b207-660ffce5cfbe")
-	)
-	(junction
-		(at 76.2 106.045)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d90b3f42-6770-476c-b166-d02526447920")
 	)
 	(junction
 		(at 160.655 164.465)
@@ -5794,12 +5502,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db456793-5355-4144-9d97-2195263d87a6")
-	)
-	(junction
-		(at 129.54 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dfd995d7-1a24-4e99-a674-c92af4293e78")
 	)
 	(junction
 		(at 94.615 71.755)
@@ -6297,16 +5999,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 116.205) (xy 145.415 116.205)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "3ede1bfd-65a1-4ba0-a6f6-575debf734da")
-	)
-	(wire
-		(pts
 			(xy 267.335 111.125) (xy 269.875 111.125)
 		)
 		(stroke
@@ -6314,16 +6006,6 @@
 			(type solid)
 		)
 		(uuid "4037a6dc-1a89-4530-a944-73d15178752d")
-	)
-	(wire
-		(pts
-			(xy 76.2 106.045) (xy 94.615 106.045)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "407b89f0-78cc-4f44-b54a-9a6b1bad0323")
 	)
 	(wire
 		(pts
@@ -6687,16 +6369,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 111.125) (xy 129.54 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "778be096-efdc-4d2a-a85b-18397581db6b")
-	)
-	(wire
-		(pts
 			(xy 74.295 174.625) (xy 92.075 174.625)
 		)
 		(stroke
@@ -6777,16 +6449,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 121.285) (xy 145.415 121.285)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8837894d-f6af-44a5-8234-a7a8cb838b0b")
-	)
-	(wire
-		(pts
 			(xy 129.54 60.325) (xy 129.54 82.55)
 		)
 		(stroke
@@ -6794,16 +6456,6 @@
 			(type default)
 		)
 		(uuid "889acc85-585b-4ab4-beb7-56cb42b07789")
-	)
-	(wire
-		(pts
-			(xy 94.615 106.045) (xy 145.415 106.045)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "88befb3c-aaf1-4368-90fe-87326aa4210c")
 	)
 	(wire
 		(pts
@@ -7294,16 +6946,6 @@
 			(type solid)
 		)
 		(uuid "c0477955-4ee8-407e-81fa-eccf1e5abe91")
-	)
-	(wire
-		(pts
-			(xy 145.415 111.125) (xy 129.54 111.125)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1eaa6b3-e641-48f6-8fd3-d47de1dde4cb")
 	)
 	(wire
 		(pts
@@ -9101,117 +8743,6 @@
 		)
 	)
 	(symbol
-		(lib_id "csa_ultracpu-eagle-import:SD-CARD-GRAVI")
-		(at 158.115 121.285 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1481bc13-a874-4a3c-8912-3b703ebe8fc0")
-		(property "Reference" "U$12"
-			(at 153.035 98.425 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "SD-CARD-GRAVI"
-			(at 153.035 146.685 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:GRAVITECH-SDCARD"
-			(at 158.115 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.115 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 158.115 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C27438"
-			(at 153.035 98.425 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3V3"
-			(uuid "2c29c005-ebbd-46ba-95fb-010c642ee9a6")
-		)
-		(pin "CD"
-			(uuid "9e6dfdae-a4d1-4c02-a2a9-ac10f9a5505e")
-		)
-		(pin "CS"
-			(uuid "d2badc01-ff3a-479c-8cc4-056eb1358bfa")
-		)
-		(pin "DI"
-			(uuid "ecf24fe1-b11f-42ae-8f34-ce0cf5ca63b4")
-		)
-		(pin "DO"
-			(uuid "bbf74213-5f92-47a3-9c86-23320ff1ffb6")
-		)
-		(pin "GND"
-			(uuid "fa0d776f-d98a-4fe9-863d-2f3ce2d2b7f6")
-		)
-		(pin "SCK"
-			(uuid "f5810690-cb89-4d9a-93fd-b0d732a3d0c0")
-		)
-		(pin "VIN"
-			(uuid "f4fa6dcb-29eb-423f-a959-25f6eaff77a2")
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
-					(reference "U$12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
 		(at 145.415 187.325 0)
 		(unit 1)
@@ -10870,6 +10401,84 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:GND")
+		(at 94.615 108.585 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77a19d3a-08a2-4c5d-a555-9526e0733acb")
+		(property "Reference" "#GND069"
+			(at 94.615 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.075 111.125 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 94.615 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 94.615 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 94.615 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "136857f1-198e-439c-832f-1c3a8b16a8f4")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "#GND069")
 					(unit 1)
 				)
 			)
