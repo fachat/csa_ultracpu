@@ -102,6 +102,7 @@ as described in the next section.
 The following issues have been identified:
 
 * Audio quality
+* On-board SD-Card slot (3.0A and 3.1A)
 
 Below are the fixes for these. Note, these are NOT yet in the BOM.
 
@@ -111,6 +112,40 @@ The DAC audio output is not linear with the given schematics. This can be fixed 
 
 * removing R30 and R32
 * replace C3 and C10 with a 22uF  electrolytic cap. Orient minus pole to the output connector
+
+### On-board SD-Card slot (3.0A and 3.1A)
+
+Many SD-Cards do not work in the on-board micro SD slot (J2). There are two reasons, both 
+related to U2 (74LVC125), the driver between the FPGA and the slot:
+
+* U2 only passes the clock while the card is selected. But a card needs at least 74 clocks 
+  while it is *not* selected, before it accepts the first command.
+* There are no pull-ups on the card side of U2, so the lines float when they are not driven. The 
+  pull-up in the FPGA does not help, as it is on the other side of U2.
+
+The rework is the same for both versions:
+
+1. Cut the trace on the top side directly at U2 pin 4. It ends there, so nothing else is disconnected. 
+2. Connect U2 pin 4 to U2 pin 7 (GND). Now the clock is always passed to the card.
+3. DAT0: add a 10k resistor from U2 pin 9 to U2 pin 14 (3.3V).
+4. DAT3 (card select): add a 10k resistor from U2 pin 11 to U2 pin 14 (3.3V).
+5. CMD (MOSI): add a 10k resistor from J2 pin 3 to J2 pin 4 (3.3V). These pins are next to each other. 
+   U2 pin 3 is the same signal as J2 pin 3.
+
+U2 pins 1, 10, 12 and 13 stay connected to the card select. So, the card always sees the clock, but only 
+sees MOSI when it is selected. This is important, as after power up a card does not use its select line,
+and could take the traffic for the other SPI devices as commands.
+
+Note: so far only the DAT0 pull-up has been tested on a real board, the complete rework has not. 
+
+Independent of this rework, use a current FPGA bitstream. Older ones send the boot image
+out on MOSI during boot, which can block an SD-Card until it is unplugged; see
+[SPI.md](https://github.com/fachat/upet_fpga/blob/main/SPI.md). 
+
+Do not use the on-board slot and an SD-Card adapter at the same time, as they share the 
+card select and the data line.
+
+This will be fixed in version 3.1B.
 
 
 ## Building
