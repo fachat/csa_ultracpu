@@ -2288,151 +2288,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "csa_ultracpu-eagle-import:MOUNT-HOLE3.2"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 2.032 0.5842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 2.032 -2.4638 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "csa_ultracpu:3,2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "MOUNTING HOLE with drill center marker"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MOUNT-HOLE3.2_1_0"
-				(polyline
-					(pts
-						(xy -0.508 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0.0508)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.898 0.898)
-					(end 1.27 0)
-					(stroke
-						(width 1.524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.508) (xy 0 -0.508)
-					)
-					(stroke
-						(width 0.0508)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0.0508)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 2.032)
-					(stroke
-						(width 0.0508)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid -0.898 -0.898)
-					(end -1.27 0)
-					(stroke
-						(width 1.524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "csa_ultracpu-eagle-import:R-EU_0207/2V"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2862,7 +2717,7 @@
 		)
 		(uuid "c098b6b9-68e3-41ff-b970-9b7674cbda56")
 	)
-	(text "CSA-ULTRACPU-V3.1A"
+	(text "CSA-ULTRACPU-V3.1B"
 		(exclude_from_sim no)
 		(at 251.46 175.26 0)
 		(effects
@@ -2906,7 +2761,7 @@
 		)
 		(uuid "e85e1e3c-cbe5-4c7a-9daf-d0025d5dec83")
 	)
-	(text "V1.2B:\n- fix pinout of LDI1117\nV1.3B:\n- adapt C values\nV1.4A:\n- fix bypass caps for Spartan 6, RGB\nV2.0A:\n- V33 and V12 only, no V25 needed (VCCAUX is 3.3V now)\nV2.2A:\n- add CR2032 battery holder\nV3.1A:\n- add more bypass caps for new bus interface"
+	(text "V1.2B:\n- fix pinout of LDI1117\nV1.3B:\n- adapt C values\nV1.4A:\n- fix bypass caps for Spartan 6, RGB\nV2.0A:\n- V33 and V12 only, no V25 needed (VCCAUX is 3.3V now)\nV2.2A:\n- add CR2032 battery holder\nV3.1A, 3.1B\n- add more bypass caps for new bus interface"
 		(exclude_from_sim no)
 		(at 251.46 165.1 0)
 		(effects
@@ -3180,6 +3035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6561d738-7e76-4dd0-99fd-c6fdbdf0413f")
+	)
+	(junction
+		(at 144.145 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6646da3a-d463-4c93-8ac4-8db7b233a153")
 	)
 	(junction
 		(at 113.665 86.36)
@@ -3524,6 +3385,12 @@
 		(uuid "c7aef187-b49c-4901-adfb-8f48e1b0953f")
 	)
 	(junction
+		(at 144.145 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8b2c1ec-df24-4407-a3ca-57483521b41e")
+	)
+	(junction
 		(at 66.04 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3804,6 +3671,16 @@
 			(type solid)
 		)
 		(uuid "068aea85-4f05-48a8-aab5-8217b06d1a4c")
+	)
+	(wire
+		(pts
+			(xy 144.145 55.88) (xy 172.72 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "06988522-13d8-41dd-80d6-d7a9bcba1e51")
 	)
 	(wire
 		(pts
@@ -5317,6 +5194,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.145 66.04) (xy 144.145 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ba96325-1ad4-4850-bcc2-de9355d2bdf4")
+	)
+	(wire
+		(pts
 			(xy 223.52 101.6) (xy 233.68 101.6)
 		)
 		(stroke
@@ -5337,7 +5224,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.255 55.88) (xy 172.72 55.88)
+			(xy 135.255 55.88) (xy 144.145 55.88)
 		)
 		(stroke
 			(width 0.1524)
@@ -6297,7 +6184,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.255 68.58) (xy 160.02 68.58)
+			(xy 135.255 68.58) (xy 144.145 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -6697,6 +6584,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.145 55.88) (xy 144.145 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d94c882b-0213-4a63-885f-cc2be9264efc")
+	)
+	(wire
+		(pts
 			(xy 111.76 76.2) (xy 111.76 73.66)
 		)
 		(stroke
@@ -6834,6 +6731,16 @@
 			(type solid)
 		)
 		(uuid "e34ca28e-d351-4b50-bb6a-7e40a27aca2a")
+	)
+	(wire
+		(pts
+			(xy 144.145 68.58) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e34ebb30-a62e-4dc8-ad08-4a0ac1a435a9")
 	)
 	(wire
 		(pts
@@ -8775,6 +8682,98 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
+		(at 144.145 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21b94b4a-27b1-4508-bfc3-09ded17959f5")
+		(property "Reference" "C88"
+			(at 145.669 60.579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 145.669 65.659 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "csa_ultracpu:C0603"
+			(at 144.145 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.145 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.145 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 145.669 60.579 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd8f42a0-c81c-466d-b1e1-678754d77f17")
+		)
+		(pin "2"
+			(uuid "17a66eb9-ccf4-4762-aa70-f1867d0b0142")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
+					(reference "C88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:GND")
 		(at 48.26 144.78 0)
 		(unit 1)
@@ -9109,81 +9108,6 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
 					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "csa_ultracpu-eagle-import:MOUNT-HOLE3.2")
-		(at 167.64 187.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2bce31b8-a041-4152-9e3a-159a956449be")
-		(property "Reference" "H4"
-			(at 169.672 187.3758 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "MOUNT-HOLE3.2"
-			(at 169.672 190.4238 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:3,2"
-			(at 167.64 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
-					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -15791,81 +15715,6 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "csa_ultracpu-eagle-import:MOUNT-HOLE3.2")
-		(at 167.64 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e5a41562-ba13-4a87-9ed4-ee0510caf6d2")
-		(property "Reference" "H3"
-			(at 169.672 179.7558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "MOUNT-HOLE3.2"
-			(at 169.672 182.8038 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:3,2"
-			(at 167.64 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
-					(reference "H3")
 					(unit 1)
 				)
 			)
