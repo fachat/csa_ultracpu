@@ -7270,7 +7270,7 @@
 		)
 		(uuid "1084ae29-6d64-4d87-b6f7-dcabd1fdaef3")
 	)
-	(text "CSA-ULTRACPU-V3.1A"
+	(text "CSA-ULTRACPU-V3.1B"
 		(exclude_from_sim no)
 		(at 198.12 179.705 0)
 		(effects

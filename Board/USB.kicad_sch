@@ -5258,7 +5258,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CSA-ULTRACPU-V3.1A"
+	(text "CSA-ULTRACPU-V3.1B"
 		(exclude_from_sim no)
 		(at 304.8 252.095 0)
 		(effects
@@ -5269,9 +5269,9 @@
 		)
 		(uuid "0d7c2a9f-e870-43cc-a80f-c97e23b17f6c")
 	)
-	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.0A:\n- add extra own SD card slot (don't populate U2 if \n  SD card adapter in SD-CARD_GRAVI is used\nV3.1A:\n- replaced ESD protection diode for USB with different type\n- Add polyfuse for USB power\n- remove old SD card adapter (wasn't working anyway with U2)\n- put enables on U2 to gnd"
+	(text "V1.1A:\n- added USB ESD protection diodes\nV2.1A:\n- replaced non-commercial footprint for USB chip\n- added boot option jumpers on USB GPIN\nV2.2A:\n- add CR2032 battery power option\nV3.0A:\n- add extra own SD card slot (don't populate U2 if \n  SD card adapter in SD-CARD_GRAVI is used\nV3.1A:\n- replaced ESD protection diode for USB with different type\n- Add polyfuse for USB power\nV3.1B\n- remove old SD card adapter (wasn't working anyway with U2)\n- put enables on U2 to gnd except MOSI, SPI pullups, series Rs"
 		(exclude_from_sim no)
-		(at 187.198 275.844 0)
+		(at 178.816 278.13 0)
 		(effects
 			(font
 				(size 2.54 2.159)
@@ -5280,7 +5280,7 @@
 		)
 		(uuid "3d5246e5-7f97-4ce3-a6b2-161bfdde60e8")
 	)
-	(text "CSA-ULTRACPU-V3.1A-20261226"
+	(text "CSA-ULTRACPU-V3.1B-20261230"
 		(exclude_from_sim no)
 		(at 304.8 274.955 0)
 		(effects
@@ -5408,16 +5408,34 @@
 		(uuid "429ae695-417d-4795-bb36-fe811cf826c7")
 	)
 	(junction
-		(at 94.615 88.9)
+		(at 100.33 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d14dc7e-b7e7-4650-ba21-f9ae2ee722ad")
+	)
+	(junction
+		(at 69.85 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "664b107b-37c6-494d-9dfe-c62b2e4b3e87")
+	)
+	(junction
+		(at 105.41 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66c83823-5aad-4012-b8ea-20de20262f95")
 	)
 	(junction
 		(at 183.515 174.625)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68951495-3216-4527-b22f-3e116b4c67d7")
+	)
+	(junction
+		(at 105.41 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e488eb6-a459-49c1-ac3f-585538b04f0f")
 	)
 	(junction
 		(at 74.295 205.105)
@@ -5430,6 +5448,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72a0361e-a1da-4e3a-a405-c3b518e8ee32")
+	)
+	(junction
+		(at 100.33 50.165)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79a2b018-1d39-4ed6-b51f-2f4420109c0a")
 	)
 	(junction
 		(at 66.675 202.565)
@@ -5480,16 +5504,28 @@
 		(uuid "a84f27b7-e916-4aa6-9c6b-06b7809935b6")
 	)
 	(junction
+		(at 110.49 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abcebb35-f616-4556-a23c-9bdc95cffeee")
+	)
+	(junction
 		(at 155.575 179.705)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac769157-4e8f-4eba-8fb2-08db25d48c8b")
 	)
 	(junction
-		(at 94.615 53.34)
+		(at 120.65 47.625)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c15e1d9b-0b18-40c8-b207-660ffce5cfbe")
+		(uuid "b9997aa7-2e37-40fe-8ad9-60f2f83aca06")
+	)
+	(junction
+		(at 51.435 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2400405-c3cd-4041-b1c6-331d10f0b4db")
 	)
 	(junction
 		(at 160.655 164.465)
@@ -5504,10 +5540,16 @@
 		(uuid "db456793-5355-4144-9d97-2195263d87a6")
 	)
 	(junction
-		(at 94.615 71.755)
+		(at 69.85 71.755)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e031a5f0-7054-4374-a524-68fe1ba8b31a")
+	)
+	(junction
+		(at 115.57 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e970d05c-c878-414f-b962-8ae3ee617588")
 	)
 	(junction
 		(at 163.195 156.845)
@@ -5529,7 +5571,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 111.125) (xy 87.63 111.125)
+			(xy 43.815 111.125) (xy 62.865 111.125)
 		)
 		(stroke
 			(width 0.1524)
@@ -5569,6 +5611,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 47.625) (xy 153.67 47.625)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0837a0a2-bb52-4dc6-9d49-a6fc3b72889b")
+	)
+	(wire
+		(pts
 			(xy 236.855 194.945) (xy 211.455 194.945)
 		)
 		(stroke
@@ -5596,6 +5648,16 @@
 			(type solid)
 		)
 		(uuid "09e614d2-1346-4804-b3a4-e239614902c4")
+	)
+	(wire
+		(pts
+			(xy 141.605 64.135) (xy 141.605 62.865)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aef52fa-815d-46a2-af51-7dfa70d95ad1")
 	)
 	(wire
 		(pts
@@ -5629,13 +5691,23 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 82.55) (xy 87.63 111.125)
+			(xy 62.865 82.55) (xy 62.865 111.125)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0d41fb25-2f08-4c01-aced-b0e7fb3cb774")
+	)
+	(wire
+		(pts
+			(xy 115.57 105.41) (xy 120.65 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d988859-7c26-4f1d-ae11-9e437efe0bb8")
 	)
 	(wire
 		(pts
@@ -5719,7 +5791,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 74.295) (xy 199.39 74.295)
+			(xy 149.225 74.295) (xy 199.39 74.295)
 		)
 		(stroke
 			(width 0)
@@ -5746,6 +5818,16 @@
 			(type default)
 		)
 		(uuid "18ceb26c-e162-48dd-a459-52065fe6ac0c")
+	)
+	(wire
+		(pts
+			(xy 110.49 99.695) (xy 110.49 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194b6364-f0e5-4412-9eb0-d978f3b7c24b")
 	)
 	(polyline
 		(pts
@@ -5779,7 +5861,7 @@
 	)
 	(wire
 		(pts
-			(xy 126.365 64.77) (xy 126.365 55.245)
+			(xy 95.25 64.77) (xy 95.25 55.245)
 		)
 		(stroke
 			(width 0)
@@ -5849,6 +5931,16 @@
 	)
 	(wire
 		(pts
+			(xy 145.415 126.365) (xy 145.415 65.405)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2233b7ea-1296-4f66-a080-b9ad0b459cf7")
+	)
+	(wire
+		(pts
 			(xy 145.415 131.445) (xy 132.715 131.445)
 		)
 		(stroke
@@ -5889,13 +5981,23 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 121.285) (xy 83.82 121.285)
+			(xy 43.815 121.285) (xy 59.055 121.285)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(uuid "293333de-ea09-408d-be08-3c4c3a8ea85f")
+	)
+	(wire
+		(pts
+			(xy 141.605 62.865) (xy 153.67 62.865)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b03b8bb-7a9a-4753-9ff9-6e8bcc556e81")
 	)
 	(wire
 		(pts
@@ -5949,13 +6051,43 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 46.99) (xy 129.54 50.165)
+			(xy 95.25 46.99) (xy 95.25 50.165)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "339a351f-3121-4fb1-a491-a30587efb17a")
+	)
+	(wire
+		(pts
+			(xy 115.57 45.085) (xy 153.67 45.085)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35ff59b3-db91-4bd3-aacf-c4bd1e225325")
+	)
+	(wire
+		(pts
+			(xy 115.57 99.695) (xy 115.57 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "382c9556-5cb9-419f-8ec5-6c2ab9f346ad")
+	)
+	(wire
+		(pts
+			(xy 105.41 99.695) (xy 105.41 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3869fbe8-7fc1-4713-9553-6bd65be1e673")
 	)
 	(wire
 		(pts
@@ -5979,13 +6111,23 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 82.55) (xy 87.63 82.55)
+			(xy 75.565 82.55) (xy 62.865 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3b32ede8-77ee-4953-9ab4-f7634f8dfe76")
+	)
+	(wire
+		(pts
+			(xy 110.49 64.135) (xy 141.605 64.135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c066656-7edd-4f01-af54-3959e02e9e25")
 	)
 	(wire
 		(pts
@@ -6009,7 +6151,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 29.21) (xy 133.35 47.625)
+			(xy 120.65 29.845) (xy 120.65 47.625)
 		)
 		(stroke
 			(width 0)
@@ -6069,7 +6211,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 50.165) (xy 153.67 50.165)
+			(xy 95.25 50.165) (xy 126.365 50.165)
 		)
 		(stroke
 			(width 0)
@@ -6099,7 +6241,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 46.99) (xy 129.54 46.99)
+			(xy 90.805 46.99) (xy 95.25 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6119,7 +6261,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 71.12) (xy 107.95 71.755)
+			(xy 83.185 71.12) (xy 83.185 71.755)
 		)
 		(stroke
 			(width 0)
@@ -6149,7 +6291,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 57.785) (xy 144.78 57.785)
+			(xy 153.67 57.785) (xy 149.225 57.785)
 		)
 		(stroke
 			(width 0)
@@ -6209,6 +6351,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 105.41) (xy 105.41 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bca663b-f0c4-4d57-885b-9901fab94dc9")
+	)
+	(wire
+		(pts
 			(xy 186.055 174.625) (xy 183.515 174.625)
 		)
 		(stroke
@@ -6249,7 +6401,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 64.77) (xy 83.82 121.285)
+			(xy 59.055 64.77) (xy 59.055 121.285)
 		)
 		(stroke
 			(width 0)
@@ -6319,7 +6471,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 55.245) (xy 126.365 55.245)
+			(xy 153.67 55.245) (xy 136.525 55.245)
 		)
 		(stroke
 			(width 0)
@@ -6389,7 +6541,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.965 29.21) (xy 76.2 29.21)
+			(xy 51.435 29.845) (xy 75.565 29.845)
 		)
 		(stroke
 			(width 0)
@@ -6399,7 +6551,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 116.205) (xy 80.01 116.205)
+			(xy 43.18 116.205) (xy 55.245 116.205)
 		)
 		(stroke
 			(width 0.1524)
@@ -6429,7 +6581,7 @@
 	)
 	(wire
 		(pts
-			(xy 126.365 64.77) (xy 115.57 64.77)
+			(xy 95.25 64.77) (xy 90.805 64.77)
 		)
 		(stroke
 			(width 0)
@@ -6449,7 +6601,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 60.325) (xy 129.54 82.55)
+			(xy 136.525 50.165) (xy 153.67 50.165)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845dcfa9-f82b-44b1-a466-930e6c306886")
+	)
+	(wire
+		(pts
+			(xy 105.41 60.325) (xy 105.41 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6459,7 +6621,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 106.045) (xy 76.2 106.045)
+			(xy 43.815 106.045) (xy 51.435 106.045)
 		)
 		(stroke
 			(width 0.1524)
@@ -6489,23 +6651,23 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 64.77) (xy 83.82 64.77)
+			(xy 105.41 105.41) (xy 100.33 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c7f02a8-687e-47b6-8492-72c8fb21e6fe")
+	)
+	(wire
+		(pts
+			(xy 75.565 64.77) (xy 59.055 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8d015995-e6e4-42a3-800a-df35b5719754")
-	)
-	(wire
-		(pts
-			(xy 144.145 52.705) (xy 153.67 52.705)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d642184-18bd-420f-8d92-e36fc8fbcd12")
 	)
 	(wire
 		(pts
@@ -6556,6 +6718,16 @@
 			(type solid)
 		)
 		(uuid "8f1fdc8b-a9f0-4eba-aee5-f80fe78bf084")
+	)
+	(wire
+		(pts
+			(xy 120.65 99.695) (xy 120.65 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f90da4e-a748-452f-97a6-8069382d864f")
 	)
 	(wire
 		(pts
@@ -6639,6 +6811,16 @@
 	)
 	(wire
 		(pts
+			(xy 145.415 65.405) (xy 153.67 65.405)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a11105d8-2588-48b3-8d55-695fbf469a2d")
+	)
+	(wire
+		(pts
 			(xy 254.635 103.505) (xy 264.795 103.505)
 		)
 		(stroke
@@ -6689,7 +6871,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 88.9) (xy 94.615 88.9)
+			(xy 83.185 88.9) (xy 69.85 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6729,7 +6911,7 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 53.34) (xy 94.615 71.755)
+			(xy 69.85 36.195) (xy 69.85 71.755)
 		)
 		(stroke
 			(width 0)
@@ -6789,6 +6971,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 82.55) (xy 105.41 89.535)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1ea9392-fcd7-4408-abdb-9997c700f78e")
+	)
+	(wire
+		(pts
 			(xy 160.655 164.465) (xy 160.655 159.385)
 		)
 		(stroke
@@ -6796,16 +6988,6 @@
 			(type solid)
 		)
 		(uuid "b2ee429f-c60f-4ccd-960c-9bebd015e1a8")
-	)
-	(wire
-		(pts
-			(xy 107.95 53.34) (xy 94.615 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b45763cc-7d1e-4035-85f6-6015c01412f1")
 	)
 	(wire
 		(pts
@@ -6819,7 +7001,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 46.99) (xy 80.01 46.99)
+			(xy 75.565 46.99) (xy 55.245 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6876,6 +7058,16 @@
 			(type solid)
 		)
 		(uuid "b9deb65d-57c2-4705-b093-3ec3d823f8f2")
+	)
+	(wire
+		(pts
+			(xy 126.365 60.325) (xy 105.41 60.325)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb5f2688-8d3c-4898-b172-e117c9a7edb2")
 	)
 	(wire
 		(pts
@@ -6969,6 +7161,16 @@
 	)
 	(wire
 		(pts
+			(xy 51.435 53.34) (xy 51.435 106.045)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54764b8-6241-4937-9761-89cfbc105773")
+	)
+	(wire
+		(pts
 			(xy 92.075 161.925) (xy 56.515 161.925)
 		)
 		(stroke
@@ -6979,7 +7181,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.205 29.21) (xy 133.35 29.21)
+			(xy 90.805 29.845) (xy 120.65 29.845)
 		)
 		(stroke
 			(width 0)
@@ -6999,13 +7201,33 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 29.21) (xy 76.2 106.045)
+			(xy 51.435 29.845) (xy 51.435 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c65fc8be-9920-43a3-a62e-6b349ca6729c")
+	)
+	(wire
+		(pts
+			(xy 83.185 53.34) (xy 51.435 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8514527-a2c2-44b2-b392-3b712fba261b")
+	)
+	(wire
+		(pts
+			(xy 120.65 47.625) (xy 120.65 89.535)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8996650-c7fc-488c-a895-9c8301e6cd14")
 	)
 	(wire
 		(pts
@@ -7049,7 +7271,7 @@
 	)
 	(wire
 		(pts
-			(xy 108.585 35.56) (xy 94.615 35.56)
+			(xy 69.85 36.195) (xy 83.185 36.195)
 		)
 		(stroke
 			(width 0)
@@ -7069,7 +7291,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 60.325) (xy 129.54 60.325)
+			(xy 153.67 60.325) (xy 136.525 60.325)
 		)
 		(stroke
 			(width 0)
@@ -7099,7 +7321,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 46.99) (xy 80.01 116.205)
+			(xy 55.245 46.99) (xy 55.245 116.205)
 		)
 		(stroke
 			(width 0)
@@ -7129,6 +7351,46 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 89.535) (xy 110.49 64.135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6136c42-63b0-4af9-bd73-b98dbdb2e87e")
+	)
+	(wire
+		(pts
+			(xy 115.57 89.535) (xy 115.57 45.085)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d656d644-d0de-43db-b33e-29a08a0ed8f2")
+	)
+	(wire
+		(pts
+			(xy 100.33 105.41) (xy 100.33 99.695)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9b96a6f-3d04-4e04-a044-7bfecefb9a1d")
+	)
+	(wire
+		(pts
+			(xy 98.425 105.41) (xy 100.33 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc7927ac-73bf-4707-99da-f3dfc9a66b17")
+	)
+	(wire
+		(pts
 			(xy 173.355 174.625) (xy 163.195 174.625)
 		)
 		(stroke
@@ -7136,16 +7398,6 @@
 			(type solid)
 		)
 		(uuid "dd90236b-8b5e-4b9e-ae91-a7e145591ec2")
-	)
-	(wire
-		(pts
-			(xy 133.35 47.625) (xy 153.67 47.625)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddaa48a4-b330-4aa7-b9d0-3d71f826d02d")
 	)
 	(wire
 		(pts
@@ -7169,13 +7421,23 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 71.755) (xy 94.615 71.755)
+			(xy 83.185 71.755) (xy 69.85 71.755)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "df5b6e07-e07d-4a8b-9986-7956f44eebb9")
+	)
+	(wire
+		(pts
+			(xy 100.33 89.535) (xy 100.33 50.165)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df901443-c285-4257-9156-481061b2ca27")
 	)
 	(wire
 		(pts
@@ -7209,16 +7471,6 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 35.56) (xy 94.615 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e189def8-b145-4b16-aef4-7b7636230c83")
-	)
-	(wire
-		(pts
 			(xy 274.955 118.745) (xy 287.655 118.745)
 		)
 		(stroke
@@ -7236,6 +7488,26 @@
 			(type default)
 		)
 		(uuid "e468c71d-6569-4045-b177-aabc08c281c8")
+	)
+	(wire
+		(pts
+			(xy 126.365 55.245) (xy 95.25 55.245)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4991d19-708e-460b-a6e2-52218e31e73c")
+	)
+	(wire
+		(pts
+			(xy 150.495 52.705) (xy 153.67 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6524479-d7aa-4797-ac9f-ee20bbbe4040")
 	)
 	(wire
 		(pts
@@ -7279,7 +7551,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 82.55) (xy 115.57 82.55)
+			(xy 90.805 82.55) (xy 105.41 82.55)
 		)
 		(stroke
 			(width 0)
@@ -7309,7 +7581,7 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 71.755) (xy 94.615 88.9)
+			(xy 69.85 71.755) (xy 69.85 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7379,7 +7651,7 @@
 	)
 	(wire
 		(pts
-			(xy 94.615 88.9) (xy 94.615 106.045)
+			(xy 69.85 88.9) (xy 69.85 106.045)
 		)
 		(stroke
 			(width 0)
@@ -7429,6 +7701,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 105.41) (xy 115.57 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa8c3121-adc3-4a97-a48c-4f76f99ca747")
+	)
+	(wire
+		(pts
 			(xy 153.035 179.705) (xy 155.575 179.705)
 		)
 		(stroke
@@ -7469,7 +7751,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 57.785) (xy 144.78 74.295)
+			(xy 149.225 57.785) (xy 149.225 74.295)
 		)
 		(stroke
 			(width 0)
@@ -7509,7 +7791,7 @@
 	)
 	(global_label "V33"
 		(shape input)
-		(at 144.145 52.705 180)
+		(at 150.495 52.705 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7519,7 +7801,7 @@
 		)
 		(uuid "050b61f5-3859-4624-99d6-b64079da3b00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.6522 52.705 0)
+			(at 144.0022 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7936,6 +8218,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape input)
+		(at 98.425 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a1757fef-99e6-4052-ade5-99f3d0dadde5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.9322 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8743,6 +9049,98 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 110.49 94.615 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1826351b-faa9-46f3-8c89-6b69655f30aa")
+		(property "Reference" "R50"
+			(at 112.014 90.043 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 112.268 95.377 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 110.49 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 111.9886 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ba2656f-e79e-427e-97ca-c04691054102")
+		)
+		(pin "2"
+			(uuid "3c9a5f60-dfd4-4d1f-b28b-387396e94c3e")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
 		(at 145.415 187.325 0)
 		(unit 1)
@@ -8922,6 +9320,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "JP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 100.33 94.615 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e9ce078-91ea-455b-b3be-cb74393da3c6")
+		(property "Reference" "R53"
+			(at 101.8286 90.805 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 101.854 94.996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 100.33 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 101.8286 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69f2bb3e-4004-462e-9d08-1530e379e8de")
+		)
+		(pin "2"
+			(uuid "74c4b6ad-d59a-4667-8cc1-5319aac38c33")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -10097,7 +10587,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LVC125")
-		(at 107.95 46.99 0)
+		(at 83.185 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10108,7 +10598,7 @@
 		(fields_autoplaced yes)
 		(uuid "6262424b-5abd-4936-a087-6705e422a886")
 		(property "Reference" "U2"
-			(at 107.95 38.1 0)
+			(at 83.185 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10118,7 +10608,7 @@
 			)
 		)
 		(property "Value" "74LVC125"
-			(at 107.95 40.64 0)
+			(at 83.185 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10128,7 +10618,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 107.95 46.99 0)
+			(at 83.185 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10139,7 +10629,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LVC125"
-			(at 107.95 46.99 0)
+			(at 83.185 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10150,7 +10640,7 @@
 			)
 		)
 		(property "Description" "Quad buffer 3-State outputs"
-			(at 107.95 46.99 0)
+			(at 83.185 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,7 +10651,7 @@
 			)
 		)
 		(property "LCSC" "C6057"
-			(at 107.95 46.99 0)
+			(at 83.185 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10408,7 +10898,7 @@
 	)
 	(symbol
 		(lib_id "csa_ultracpu-eagle-import:GND")
-		(at 94.615 108.585 0)
+		(at 69.85 108.585 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10418,7 +10908,7 @@
 		(dnp no)
 		(uuid "77a19d3a-08a2-4c5d-a555-9526e0733acb")
 		(property "Reference" "#GND069"
-			(at 94.615 108.585 0)
+			(at 69.85 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10429,7 +10919,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.075 111.125 0)
+			(at 67.31 111.125 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10440,7 +10930,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 94.615 108.585 0)
+			(at 69.85 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,7 +10941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 94.615 108.585 0)
+			(at 69.85 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10462,7 +10952,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 94.615 108.585 0)
+			(at 69.85 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10656,6 +11146,98 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 105.41 94.615 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f3de4ec-4dd5-4e82-847e-fc158874de2a")
+		(property "Reference" "R6"
+			(at 106.9086 90.805 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 106.934 94.996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 105.41 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 106.9086 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20e3dafa-c090-4c5d-9663-94aed0cc2378")
+		)
+		(pin "2"
+			(uuid "3f79e2b9-3b61-41f8-aab5-2293ea554579")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:VCC")
 		(at 198.12 139.7 270)
 		(unit 1)
@@ -10728,6 +11310,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "#SUPPLY03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 131.445 50.165 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84026633-6012-4dc8-a47b-a589605fea52")
+		(property "Reference" "R55"
+			(at 131.826 53.594 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "33"
+			(at 127.635 53.467 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 131.445 50.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 131.445 50.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 131.445 50.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17634"
+			(at 127.635 48.6664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f87509e-b5b9-4dc8-94ec-d0139d755aca")
+		)
+		(pin "2"
+			(uuid "ee6652a8-6df2-4a9d-9665-d8ca43c23596")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -10906,7 +11580,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LVC125")
-		(at 107.95 64.77 0)
+		(at 83.185 64.77 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10917,7 +11591,7 @@
 		(fields_autoplaced yes)
 		(uuid "9680c74a-a097-400a-abdc-92e459b9dadf")
 		(property "Reference" "U2"
-			(at 107.95 55.88 0)
+			(at 83.185 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10927,7 +11601,7 @@
 			)
 		)
 		(property "Value" "74LVC125"
-			(at 107.95 58.42 0)
+			(at 83.185 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10937,7 +11611,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 107.95 64.77 0)
+			(at 83.185 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10948,7 +11622,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LVC125"
-			(at 107.95 64.77 0)
+			(at 83.185 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10959,7 +11633,7 @@
 			)
 		)
 		(property "Description" "Quad buffer 3-State outputs"
-			(at 107.95 64.77 0)
+			(at 83.185 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10970,7 +11644,7 @@
 			)
 		)
 		(property "LCSC" "C6057"
-			(at 107.95 64.77 0)
+			(at 83.185 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11356,7 +12030,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LVC125")
-		(at 108.585 29.21 0)
+		(at 83.185 29.845 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11367,7 +12041,7 @@
 		(fields_autoplaced yes)
 		(uuid "a1eef5ce-a8ff-4f30-a190-d4f27baf2200")
 		(property "Reference" "U2"
-			(at 108.585 20.32 0)
+			(at 83.185 20.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11377,7 +12051,7 @@
 			)
 		)
 		(property "Value" "74LVC125"
-			(at 108.585 22.86 0)
+			(at 83.185 23.495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11387,7 +12061,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 108.585 29.21 0)
+			(at 83.185 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11398,7 +12072,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LVC125"
-			(at 108.585 29.21 0)
+			(at 83.185 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11409,7 +12083,7 @@
 			)
 		)
 		(property "Description" "Quad buffer 3-State outputs"
-			(at 108.585 29.21 0)
+			(at 83.185 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11420,7 +12094,7 @@
 			)
 		)
 		(property "LCSC" "C6057"
-			(at 108.585 29.21 0)
+			(at 83.185 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12282,6 +12956,190 @@
 		)
 	)
 	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 131.445 60.325 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7701990-4d85-4148-a66b-174dce8fe6e7")
+		(property "Reference" "R56"
+			(at 131.826 63.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "33"
+			(at 127.635 63.627 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 131.445 60.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 131.445 60.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 131.445 60.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17634"
+			(at 127.635 58.8264 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93daa4d7-2573-4854-8cfa-fc26bd58358f")
+		)
+		(pin "2"
+			(uuid "bb8b484a-2d4b-4286-b1a9-f99e59bcd33e")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 120.65 94.615 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9bf47cf-bef1-42ce-a9c7-1e72300b2c7d")
+		(property "Reference" "R52"
+			(at 122.174 90.043 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 122.428 95.377 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 120.65 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 122.1486 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34c2daf5-2d0f-41c6-8a9e-ac1aba5a45b5")
+		)
+		(pin "2"
+			(uuid "20ba9527-4a53-4d70-8903-28c726e21a09")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "csa_ultracpu-eagle-import:CPOL-EUE2.5-6")
 		(at 177.165 144.78 0)
 		(unit 1)
@@ -12460,6 +13318,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 115.57 94.615 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce173da0-03ba-4687-9cce-cb985053069e")
+		(property "Reference" "R51"
+			(at 117.094 90.043 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "10k"
+			(at 117.348 95.377 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 115.57 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 117.0686 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d3e0719-1579-4254-863f-9c9f330a4854")
+		)
+		(pin "2"
+			(uuid "8721ffce-ed26-4bbf-808e-948b90d3aa18")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -12652,7 +13602,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LVC125")
-		(at 107.95 82.55 0)
+		(at 83.185 82.55 0)
 		(mirror y)
 		(unit 3)
 		(body_style 1)
@@ -12663,7 +13613,7 @@
 		(dnp no)
 		(uuid "d954eac6-d47d-4a89-a5e8-b6ac33476e89")
 		(property "Reference" "U2"
-			(at 107.95 73.66 0)
+			(at 83.185 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12673,7 +13623,7 @@
 			)
 		)
 		(property "Value" "74LVC125"
-			(at 107.95 76.2 0)
+			(at 83.185 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12683,7 +13633,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
-			(at 107.95 82.55 0)
+			(at 83.185 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12694,7 +13644,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LVC125"
-			(at 107.95 82.55 0)
+			(at 83.185 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12705,7 +13655,7 @@
 			)
 		)
 		(property "Description" "Quad buffer 3-State outputs"
-			(at 107.95 82.55 0)
+			(at 83.185 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +13666,7 @@
 			)
 		)
 		(property "LCSC" "C6057"
-			(at 107.95 82.55 0)
+			(at 83.185 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12928,6 +13878,98 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
 					(reference "#GND031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "csa_ultracpu-eagle-import:R-EU_0204/7")
+		(at 131.445 55.245 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecc60066-9d4f-4e2d-9cd0-c962bcac9b0c")
+		(property "Reference" "R54"
+			(at 132.334 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "33"
+			(at 127.635 58.547 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 131.445 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 131.445 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 131.445 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17634"
+			(at 127.635 53.7464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ecb65512-852e-405f-898c-1664fafc28b8")
+		)
+		(pin "2"
+			(uuid "a0795343-a576-4775-893b-2c78bf8dc5c7")
+		)
+		(instances
+			(project "csa_ultracpu"
+				(path "/381336a5-a662-4c84-a650-90475fa59a97/2002a839-3bb0-44ee-a1e7-391421f825e7"
+					(reference "R54")
 					(unit 1)
 				)
 			)

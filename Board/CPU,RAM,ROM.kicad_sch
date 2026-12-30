@@ -4640,7 +4640,7 @@
 		)
 		(uuid "4752df34-8142-4d58-8f07-af4efabae6f0")
 	)
-	(text "CSA-UTRACPU-V3.1A"
+	(text "CSA-UTRACPU-V3.1"
 		(exclude_from_sim no)
 		(at 318.77 261.62 0)
 		(effects
