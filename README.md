@@ -125,21 +125,25 @@ related to U2 (74LVC125), the driver between the FPGA and the slot:
 
 The rework is the same for both versions:
 
-1. Cut the trace on the top side directly at U2 pin 4. It ends there, so nothing else is disconnected. 
-2. Connect U2 pin 4 to U2 pin 7 (GND). Now the clock is always passed to the card.
-3. DAT0: add a 10k resistor from U2 pin 9 to U2 pin 14 (3.3V).
+1. DAT0 (MISO): add a 10k resistor from U2 pin 9 to U2 pin 14 (3.3V). This is the most important fix, 
+   the card did not work without it.
+2. Cut the trace on the top side directly at U2 pin 4. It ends there, so nothing else is disconnected. 
+3. Connect U2 pin 4 to U2 pin 7 (GND). Now the clock is always passed to the card.
 4. DAT3 (card select): add a 10k resistor from U2 pin 11 to U2 pin 14 (3.3V).
-5. CMD (MOSI): add a 10k resistor from J2 pin 3 to J2 pin 4 (3.3V). These pins are next to each other. 
-   U2 pin 3 is the same signal as J2 pin 3.
+5. CMD (MOSI): add a 10k resistor from U2 pin 3 to 3.3V. J2 pin 3 is the same signal, and is next 
+   to J2 pin 4 (3.3V), so the resistor can also be placed there.
 
 U2 pins 1, 10, 12 and 13 stay connected to the card select. So, the card always sees the clock, but only 
 sees MOSI when it is selected. This is important, as after power up a card does not use its select line,
 and could take the traffic for the other SPI devices as commands.
 
-Note: so far only the DAT0 pull-up has been tested on a real board, the complete rework has not. 
+The rework has been tested on a 3.0A board, and makes the card work even with an older FPGA bitstream 
+and boot ROM. The 3.1A has the same circuit and layout here, but has not been tested yet.
 
-Independent of this rework, use a current FPGA bitstream. Older ones send the boot image
-out on MOSI during boot, which can block an SD-Card until it is unplugged; see
+A current FPGA bitstream is still recommended. Older ones send the boot image out on MOSI during 
+boot, which can block an SD-Card until it is unplugged. The rework protects a card in the on-board
+slot from this, but not a card in an SD-Card adapter, as its clock and MOSI lines do not go
+through U2. See
 [SPI.md](https://github.com/fachat/upet_fpga/blob/main/SPI.md). 
 
 Do not use the on-board slot and an SD-Card adapter at the same time, as they share the 
