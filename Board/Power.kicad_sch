@@ -2717,7 +2717,7 @@
 		)
 		(uuid "c098b6b9-68e3-41ff-b970-9b7674cbda56")
 	)
-	(text "CSA-ULTRACPU-V3.1B"
+	(text "CSA-ULTRACPU-V3.2A"
 		(exclude_from_sim no)
 		(at 251.46 175.26 0)
 		(effects
@@ -10710,98 +10710,6 @@
 			(project "csa_ultracpu"
 				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
 					(reference "#GND042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "csa_ultracpu-eagle-import:C-EUC0603")
-		(at 132.08 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "60426092-0239-4645-a20b-1cfe314eff0d")
-		(property "Reference" "C35"
-			(at 133.604 78.359 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 133.604 83.439 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "csa_ultracpu:C0603"
-			(at 132.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 133.604 78.359 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6da98b89-c070-4ced-ab37-2b6579639dcd")
-		)
-		(pin "2"
-			(uuid "d0b05f58-8e40-45d5-8218-a0931ee5491d")
-		)
-		(instances
-			(project "csa_ultracpu"
-				(path "/381336a5-a662-4c84-a650-90475fa59a97/9a31233f-ca04-4c2c-b272-c5e144bd19b1"
-					(reference "C35")
 					(unit 1)
 				)
 			)

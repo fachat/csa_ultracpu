@@ -5258,7 +5258,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CSA-ULTRACPU-V3.1B"
+	(text "CSA-ULTRACPU-V3.2A"
 		(exclude_from_sim no)
 		(at 304.8 252.095 0)
 		(effects

@@ -381,7 +381,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Changes in 3.0A:\n- Move from TQFP XC6XLS9 to a BGA XC6XLS25 Spartan variant \n  for more I/O and logic capacity.\n- Extend SRAM from 512k x 8 chips to 512k x 16 for double \n  RAM capacity\n- move SPI selector into the FPGA\nChanges in 3.1A:\n- redesign bus interface to allow bi-directional transfers\n  (i.e. bus master reads/writes on system memory)\n- Fix I2C design for monitor EDID read out\nChanges in 3.1B:\n- fix SPI SD Card interface"
+	(text "Changes in 3.0A:\n- Move from TQFP XC6XLS9 to a BGA XC6XLS25 Spartan variant \n  for more I/O and logic capacity.\n- Extend SRAM from 512k x 8 chips to 512k x 16 for double \n  RAM capacity\n- move SPI selector into the FPGA\nChanges in 3.1A:\n- redesign bus interface to allow bi-directional transfers\n  (i.e. bus master reads/writes on system memory)\n- Fix I2C design for monitor EDID read out\nChanges in 3.1B (unreleased):\n- fix SPI SD Card interface\nChanges in 3.2A:\n- fixing audio output circuit"
 		(exclude_from_sim no)
 		(at 49.53 144.78 0)
 		(effects
@@ -392,7 +392,7 @@
 		)
 		(uuid "7347590b-5f6d-45cf-9d86-e21ef24805c0")
 	)
-	(text "CSA-ULTRACPU-V3.1B"
+	(text "CSA-ULTRACPU-V3.2A"
 		(exclude_from_sim no)
 		(at 194.31 172.72 0)
 		(effects
